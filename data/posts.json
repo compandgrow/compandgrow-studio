@@ -687,7 +687,7 @@
    "caption": "studio/films/brain-03/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled.",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week.",
    "format_version": 4
   },
   {
@@ -705,7 +705,7 @@
    "caption": "studio/films/fact-07/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled.",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week.",
    "format_version": 4
   },
   {
@@ -723,7 +723,7 @@
    "caption": "studio/films/brain-04/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled.",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week.",
    "format_version": 4
   },
   {
@@ -741,7 +741,7 @@
    "caption": "studio/films/fact-08/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled.",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week.",
    "format_version": 4
   },
   {
@@ -759,7 +759,7 @@
    "caption": "studio/films/time-chamber/captions/time-chamber-full.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com)",
+   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week.",
    "format_version": 4
   },
   {
@@ -777,7 +777,7 @@
    "caption": "studio/films/time-chamber/captions/time-chamber-cut-real.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com)",
+   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week.",
    "format_version": 4
   },
   {
@@ -795,7 +795,7 @@
    "caption": "studio/films/time-chamber/captions/time-chamber-cut-stamp.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com)",
+   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week.",
    "format_version": 4
   }
  ]
