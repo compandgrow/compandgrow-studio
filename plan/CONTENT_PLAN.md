@@ -7,6 +7,9 @@
 ## Style test: 3D motion vs cards (Nov 23 - Dec 6)
 The moving opener (Nov 9) did not cut the skip rate (fact-02 70% vs fact-01 64%), so effects alone are not the fix. Next test: a new 3D motion kit (three.js, code-rendered, no AI video) with fast kinetic captions and a visual change every 1-1.5 s, against the current cards kit on the same topic types (2 fact shorts + 2 brain tests per week each). Judged after 2 weeks; the winner becomes the house style. Spec in config/format.json → tunable.style_test_3d.
 
+## Upload block, round 2 (Nov 23 - Dec 3)
+The Nov 23 and Nov 30 runs made 8 Reels (brain-03/04, fact-07/08, LONGHOUR film + 2 cuts) but the scheduled sessions' proxy refused Zernio's upload host (403 "no rule allows this host") even though the Default environment allows *.r2.cloudflarestorage.com; manual sessions could upload. Nothing posted Nov 27 - Dec 3. Dec 3: all 7 PASS pieces uploaded from a manual session and scheduled Dec 3-9; the exact host late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com was added to the environment's allow-list. A follow-up check runs after the Dec 7 run.
+
 ## Instagram disconnect Nov 18-20
 Meta invalidated Zernio's token for @compandgrow on Nov 18 11:38 UTC ("password changed or session reset for security"). brain-01 and fact-03 stuck in 'publishing'; Jazzy reconnected Nov 20 06:35 UTC (new token valid to Jan 19, 2027) and both posted within a minute (late, back-to-back). Weekly run: check accounts_get_account_health first; if the token is invalid, tell Jazzy in the report's first line.
 
