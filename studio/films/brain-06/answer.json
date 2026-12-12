@@ -1,0 +1,37 @@
+{
+ "answer": "ANTICLOCKWISE",
+ "option": "B",
+ "working": "6 gear meshes flip the direction 6 times (even: no change) and the crossed belt flips it once more, so 7 flips: the red gear turns anticlockwise.",
+ "flips": 7,
+ "meshes": [
+  [
+   "G1",
+   "G2"
+  ],
+  [
+   "G2",
+   "G3"
+  ],
+  [
+   "G3",
+   "G4"
+  ],
+  [
+   "G5",
+   "G6"
+  ],
+  [
+   "G6",
+   "G7"
+  ],
+  [
+   "G7",
+   "G8"
+  ]
+ ],
+ "belt": [
+  "G4",
+  "G5",
+  "crossed"
+ ]
+}

@@ -1,0 +1,2 @@
+Answer: ANTICLOCKWISE (B).
+Six gear meshes flip the direction six times (no net change), and the crossed belt flips it once more: seven flips, so the red gear turns the opposite way to the yellow one.

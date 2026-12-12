@@ -1,0 +1,2 @@
+Answer: exit C.
+From the tap the pipe goes left first, then down, right, down, back left, down, and right across to C, passing straight through 7 crossings without ever turning at one.

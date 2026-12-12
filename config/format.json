@@ -1,7 +1,7 @@
 {
- "version": 4,
- "updated": "2026-11-07",
- "why": "Week-1 data (Nov 1-7): the 119 s LODESTONE film reached 340 with 42% skips and 24 s avg watch; every short (cuts, game, reveal, fact) reached 126-168 with 58-71% skips and 4-8 s watch. Shorts open on still text cards; the film opens on an animated device. v4: keep films ~90 s (question in 10 s), moving openers on shorts, reveal becomes a full fact short. Game #2 got the first game comment (answer held back) - keep.",
+ "version": 5,
+ "updated": "2026-12-07",
+ "why": "Fact shorts lose the average viewer on beat 1 in 6 of 7 tries (3.4-6.3 s held). The exception is fact-06, whose beat 1 was the result with no year ('Pitch looks solid. It's a liquid.': 9.2 s / 0.42). Viewers left on a dated beat 1 (fact-02/03/04/05) or on a how-it-works beat 1 (fact-07 'Batteries push 40,000 volts into thin wires', 5.3 s; STILLWING lost its viewers on the same kind of line). Hooks with an act + number skipped 41.8-44.4% (fact-03/05); absence/claim hooks with no number 59.7-70.2% (fact-01/02/07). v5 changes only the fact structure.",
  "owner_note": "The performance-analyst may change anything in 'tunable' (one change per version, see .claude/agents/performance-analyst.md). Nothing in 'locked' may change without Jazzy.",
  "tunable": {
   "film": {
@@ -174,11 +174,11 @@
    "structure": [
     {
      "slot": "hook",
-     "note": "the unbelievable true claim in big text from frame 0, <= 8 words"
+     "note": "a strange act + a number, <= 8 words, NO year (e.g. 'drilled 12 km'). Not an absence claim ('has no moving parts') without a number"
     },
     {
      "slot": "beats",
-     "note": "2-4 cards: one line + one number each, ~3.5 s"
+     "note": "2-4 cards: one line + one number each, ~3.5 s. Beat 1 = the visible result or the biggest number, no year and no how-it-works. Mechanism and years only from beat 2, years in the stat chip"
     },
     {
      "slot": "payoff",
@@ -292,7 +292,16 @@
    "judge_after_reels": 7,
    "first_test": "fact-02 Camp Century, Mon Nov 9 (moving opener) vs fact-01 (still opener: 126 reach, 64% skip, 3.9 s)",
    "brain_test_trial": "Jazzy's idea (Nov 7): attention/memory/calc games. Trial Wed+Sat Nov 15-28, judged after 4.",
-   "style_test_3d": "Planned Nov 18 after the Nov 9 moving-opener test showed no change (fact-02: 70% skip vs fact-01 64%)."
+   "style_test_3d": "Planned Nov 18 after the Nov 9 moving-opener test showed no change (fact-02: 70% skip vs fact-01 64%).",
+   "until": "2026-12-07"
+  },
+  {
+   "version": 5,
+   "from": "2026-12-07",
+   "summary": "fact shorts: hook = act + number, no year; beat 1 = visible result, no year, no mechanism; years/mechanism from beat 2",
+   "evidence": "data/performance/learnings.md 2026-12-07 rules 1-2 (fact-01..07, STILLWING); v4 had 22 Reels since Nov 7",
+   "judge_after_reels": 7,
+   "judge_on": "fact hold (bar 5.3 s fact median, goal 9 s+ like fact-06) and skip (bar 59.7% fact median, goal <= 45%); first fact made under v5 is fact-09 (fact-08 was built under v4 but already has a no-year result beat 1)"
   }
  ]
 }

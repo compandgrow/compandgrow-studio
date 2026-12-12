@@ -1,0 +1,164 @@
+[
+ {
+  "id": "a1",
+  "text": "This twenty-two-ton train stands on one rail.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "b1",
+  "text": "No stand. No second rail.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "b2",
+  "text": "So why doesn't it fall?",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c1",
+  "text": "This was real.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c2",
+  "text": "It carried forty passengers.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c3",
+  "text": "Guests tried to rock it. It wouldn't roll.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c4",
+  "text": "Inside, two gyroscopes spin opposite ways.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c5",
+  "text": "When the car leans, they push it back upright.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c6",
+  "text": "It gave public rides in London.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c7",
+  "text": "It worked. Nobody bought it.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c8",
+  "text": "The fear: if the gyros stop, it falls.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "c9",
+  "text": "A scale model stood on a steel wire rope.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "d1",
+  "text": "Plumbline asks: what if the rail was a cable?",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "d2",
+  "text": "One steel cable across a gorge. No towers between.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "d3",
+  "text": "Two counter-spun gyros. Nine thousand revs a minute.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "e1",
+  "text": "Trial one. Forty riders rush to one side.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "e2",
+  "text": "Held. Under two degrees of lean.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "e3",
+  "text": "Trial two. A three-hundred-metre span. Twelve tons.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "e4",
+  "text": "A seventy kilometre an hour crosswind. Held.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "e5",
+  "text": "Trial three. One point two kilometres. Sixty tons.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "e6",
+  "text": "Ninety kilometres an hour, at mid-span. Held.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "f1",
+  "text": "One catch.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "f2",
+  "text": "The gyros can never stop.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "f3",
+  "text": "Cut the power, and it stays up forty-one minutes.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "f4",
+  "text": "Then it must be on a platform.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "f5",
+  "text": "Cleared. Never switch it off.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "g1",
+  "text": "Next case Sunday. Follow comp and grow.",
+  "voice": "bm_george",
+  "speed": 0.95
+ }
+]

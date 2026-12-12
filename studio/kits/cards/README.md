@@ -28,7 +28,7 @@ The drawing is not hand-made: the piece's `puzzle.py` builds the geometry, compu
 (`window.PUZZLE = {view, svg}`), `FACTS.md` (answer + working) and `answer.json`. Run `python3 puzzle.py` before build.sh.
 `brain/gears.py` places spur gears with one shared module, measures the mesh graph from the coordinates (touch = centre
 distance equals sum of pitch radii; any other pair must clear by 2.5 modules or it raises), solves directions/speeds by BFS
-and phases the teeth so they interleave. SVG classes `pulse` (scale pulse) and `bob` (float) animate during the puzzle;
+and phases the teeth so they interleave. SVG classes `pulse` (scale pulse) and `bob` (float) animate during the puzzle; `data-flow="px/s"` on a dashed stroke moves its dashes (water at a pipe inlet, brain-05);
 never animate gear rotation (it gives the answer away).
 `data.js` fields: `tag` (pill above the title), `hook`, `hookSize`, `question`, `timer` (s), `options` ([{k, t, icon: 'cw'|'ccw'}])
 or `prompt` (single pill, e.g. 'COMMENT A NUMBER'), optional `chip` (yellow pill under the A/B options for the whole puzzle scene, e.g. 'COMMENT A OR B'; `chipTop` default 1515), `end`. Captions: `captions/main.txt` (never the answer) + `captions/answer.txt`.

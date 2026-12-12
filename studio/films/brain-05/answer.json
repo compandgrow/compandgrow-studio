@@ -1,0 +1,48 @@
+{
+ "answer": "C",
+ "working": "From the tap the water goes down to (450, 150), left to (230, 150), down to (230, 420), right to (700, 420), down to (700, 600), left to (300, 600), down to (300, 690), right to (750, 690), down to (750, 800) = exit C. It passes straight over/under 7 crossings and never turns at one.",
+ "path": [
+  [
+   450,
+   30
+  ],
+  [
+   450,
+   150
+  ],
+  [
+   230,
+   150
+  ],
+  [
+   230,
+   420
+  ],
+  [
+   700,
+   420
+  ],
+  [
+   700,
+   600
+  ],
+  [
+   300,
+   600
+  ],
+  [
+   300,
+   690
+  ],
+  [
+   750,
+   690
+  ],
+  [
+   750,
+   800
+  ]
+ ],
+ "crossings": 8,
+ "wet_crossings": 7
+}

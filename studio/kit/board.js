@@ -1,4 +1,5 @@
-// Engineering Briefing Board kit v3: one continuous whiteboard wall, filmed.
+// Engineering Briefing Board kit v3 (+ v4 additions, all optional: orange ink, rigs, fill/glow/spin ink, lvl keys, screen-space HUD):
+// one continuous whiteboard wall, filmed.
 // A scene is data (scenes/*.json): the board, a camera built from overlapping eased moves,
 // and elements that live on the board:
 //   prints   cut-out photos mounted a few mm off the board (real shadows, parallax, weight)
@@ -39,11 +40,11 @@ export function bease(u, a = 2, b = 2) {
 // ---------------------------------------------------------------- theme
 export const THEME = {
   enamel: '#F3F1EB', wall: '#8F8B83', frame: '#B9BCBF',
-  graphite: '#23272E', blue: '#1F4FC8', red: '#D33A21', grey: '#6C727B', water: '#5F86DA',
+  graphite: '#23272E', blue: '#1F4FC8', red: '#D33A21', grey: '#6C727B', water: '#5F86DA', orange: '#E8761C',
   paper: '#FBFAF6', shadow: '30,26,20',
-  magnet: { red: ['#E04A2F', '#A82813'], graphite: ['#4A4F57', '#202328'], blue: ['#3463D6', '#1A3C99'], white: ['#FFFFFF', '#D6D4CE'] },
+  magnet: { red: ['#E04A2F', '#A82813'], graphite: ['#4A4F57', '#202328'], blue: ['#3463D6', '#1A3C99'], white: ['#FFFFFF', '#D6D4CE'], orange: ['#F28C33', '#B5540E'] },
 };
-const INK = c => ({ graphite: THEME.graphite, ink: THEME.graphite, blue: THEME.blue, red: THEME.red, grey: THEME.grey, water: THEME.water })[c] || c || THEME.graphite;
+const INK = c => ({ graphite: THEME.graphite, ink: THEME.graphite, blue: THEME.blue, red: THEME.red, grey: THEME.grey, water: THEME.water, orange: THEME.orange })[c] || c || THEME.graphite;
 export const FONT = { marker: 'LXGW Marker Gothic', sc: 'Archivo', sans: 'Archivo', mono: 'Plex Mono' };
 
 // ---------------------------------------------------------------- assets
@@ -181,6 +182,10 @@ function motion(e, t) {
     const tau = t - j.t; if (tau <= 0 || tau > 1) continue;
     const k = Math.exp(-(j.k || 9) * tau) * Math.sin(Math.min(1, tau / .03) * Math.PI / 2) * Math.cos(tau * (j.f || 22));
     X += (j.dx || 0) * k; Y += (j.dy || 0) * k; rot += (j.dr || 0) * k;
+  }
+  if (e.rig) for (const g of rigsAt(e.rig, t)) {   // v4: a tag riding on a rig (tilts and travels with it)
+    const a_ = g.r * D2R, ux = X - g.px, uy = Y - g.py;
+    X = g.px + g.dx + ux * Math.cos(a_) - uy * Math.sin(a_); Y = g.py + g.dy + ux * Math.sin(a_) + uy * Math.cos(a_); rot += g.r;
   }
   const A = e.arrive;
   if (A) {
@@ -371,8 +376,8 @@ function stampTexture(e) {
 function drawStamp(x, e, t) {
   if (t < e.t) return; const u = seg(t, e.t, e.t + .07), T = e._tex;
   const sc = lerp(1.18, 1, eo(u)), [X, Y] = e.xy;
-  x.save(); x.translate(X, Y); x.rotate((e.rot || 0) * D2R); x.scale(sc, sc);
-  x.globalAlpha = clamp(u * 1.6) * (e.alpha ?? .9); x.drawImage(T.cv, -T.w / 2, -T.h / 2); x.restore();
+  x.save(); if (e.rig) applyRig(x, e.rig, t); x.translate(X, Y); x.rotate((e.rot || 0) * D2R); x.scale(sc, sc);
+  x.globalAlpha = clamp(u * 1.6) * (e.alpha ?? .9) * (e.out != null ? 1 - seg(t, e.out, e.out + (e.outD || .4)) : 1); x.drawImage(T.cv, -T.w / 2, -T.h / 2); x.restore();
 }
 
 // ---------------------------------------------------------------- ink on the board
@@ -417,7 +422,7 @@ function drawWrite(x, e, t) {
   const p = inkProg(e, t); if (p <= 0) return null;
   const { g, width, s } = writeLayout(e), [X, Y] = pt(e.xy), col = INK(e.color);
   const x0 = e.align === 'center' ? -width / 2 : e.align === 'right' ? -width : 0;
-  const n = g.filter(q => !q.sp).length; let idx = 0, tip = null;
+  const n = g.filter(q => !q.sp).length; let idx = 0, tip = null; const ga = x.globalAlpha;
   x.save(); x.translate(X, Y); if (e.rot) x.rotate(e.rot * D2R);
   x.font = `400 ${s}px "${FONT.marker}"`; x.textBaseline = 'alphabetic'; x.textAlign = 'left';
   for (const q of g) {
@@ -429,8 +434,8 @@ function drawWrite(x, e, t) {
       x.beginPath(); x.moveTo(-s, -s * 1.2); x.lineTo(k + s * .5, -s * 1.2); x.lineTo(k - s * .35, s * .4); x.lineTo(-s, s * .4); x.closePath(); x.clip();
       tip = [X + x0 + q.x + Math.min(q.w, Math.max(0, k)), Y - s * .35 + Math.sin(ci * 9) * s * .18];
     }
-    x.globalAlpha = .9; x.fillStyle = col; x.fillText(q.ch, 0, 0);
-    x.globalAlpha = .22; x.strokeStyle = col; x.lineWidth = s * .022; x.lineJoin = 'round'; x.strokeText(q.ch, 0, 0);   // ink pools at the edges
+    x.globalAlpha = ga * .9; x.fillStyle = col; x.fillText(q.ch, 0, 0);
+    x.globalAlpha = ga * .22; x.strokeStyle = col; x.lineWidth = s * .022; x.lineJoin = 'round'; x.strokeText(q.ch, 0, 0);   // ink pools at the edges
     x.restore();
   }
   x.restore();
@@ -467,6 +472,21 @@ function drawInkCore(x, e, t) {
     if (e.arrows !== false) { arrowHead(x, A, back, lw, col); if (u >= .999) arrowHead(x, B, back + Math.PI, lw, col); }
     else { const bar = q => { const P3 = new Path2D(); P3.moveTo(q[0], q[1] - lw * 2.6); P3.lineTo(q[0], q[1] + lw * 2.6); inkStroke(x, P3, lw, col); }; bar(A); if (u >= .999) bar(B); }
     tip = u < 1 ? r.tip : null;
+  } else if (e.kind === 'fill') {   // v4: a flat tint inside a closed polygon, faded in over d
+    const P = e.points.map(pt), path = new Path2D(); path.moveTo(...P[0]); for (const q of P.slice(1)) path.lineTo(...q); path.closePath();
+    const a0 = x.globalAlpha; x.globalAlpha = a0 * (e.alpha ?? .25) * p; x.fillStyle = col; x.fill(path); x.globalAlpha = a0;
+  } else if (e.kind === 'glow') {   // v4: a soft radial glow (multiplied onto the enamel it reads as a tint of light)
+    const [X, Y] = e.c, r = e.r || 100, g = x.createRadialGradient(X, Y, r * .05, X, Y, r);
+    g.addColorStop(0, col); g.addColorStop(.45, col); g.addColorStop(1, 'rgba(255,255,255,0)');
+    const a0 = x.globalAlpha; x.globalAlpha = a0 * (e.alpha ?? .6) * p; x.fillStyle = g; x.beginPath(); x.arc(X, Y, r, 0, Math.PI * 2); x.fill(); x.globalAlpha = a0;
+  } else if (e.kind === 'spin') {   // v4: a spinning disc: rim, hub and spokes; speed from rps keys [[t, rev/s], ...]
+    const [X, Y] = e.c, r = e.r || 100, n = e.n || 4, ang = (e.dir ?? 1) * 2 * Math.PI * integ(e.rps, t) + (e.a0 || 0);
+    const a0 = x.globalAlpha; x.globalAlpha = a0 * clamp(p * 2);
+    const rim = new Path2D(); rim.arc(X, Y, r, 0, Math.PI * 2); inkStroke(x, rim, lw, col);
+    const hub = new Path2D(); hub.arc(X, Y, r * .16, 0, Math.PI * 2); inkStroke(x, hub, lw * .8, col);
+    for (let i = 0; i < n; i++) { const a = ang + i * 2 * Math.PI / n, S = new Path2D(); S.moveTo(X + Math.cos(a) * r * .16, Y + Math.sin(a) * r * .16); S.lineTo(X + Math.cos(a) * r * .94, Y + Math.sin(a) * r * .94); inkStroke(x, S, lw * .75, col); }
+    if (e.mark) { const a = ang, M = new Path2D(); M.arc(X + Math.cos(a) * r * .72, Y + Math.sin(a) * r * .72, r * .11, 0, Math.PI * 2); x.fillStyle = INK(e.mark); x.fill(M); }
+    x.globalAlpha = a0;
   } else if (e.kind === 'write') {
     tip = drawWrite(x, e, t);
   } else if (e.kind === 'arc') {
@@ -497,7 +517,36 @@ function drawInkCore(x, e, t) {
   }
   return tip;
 }
+// v4: piecewise-linear keys [[t, v], ...] → value at t, and its integral from the first key
+function keyAt(K, t) { if (!K || !K.length) return 1; if (t <= K[0][0]) return K[0][1]; for (let i = 1; i < K.length; i++) if (t <= K[i][0]) return lerp(K[i - 1][1], K[i][1], seg(t, K[i - 1][0], K[i][0])); return K[K.length - 1][1]; }
+function integ(K, t) {
+  if (!K || !K.length) return 0; let s = 0;
+  for (let i = 0; i < K.length; i++) {
+    const [t0, v0] = K[i]; if (t <= t0) break; const nx = K[i + 1];
+    if (!nx) { s += v0 * (t - t0); break; }
+    const te = Math.min(t, nx[0]), vt = lerp(v0, nx[1], (te - t0) / Math.max(1e-6, nx[0] - t0)); s += (v0 + vt) / 2 * (te - t0); if (t <= nx[0]) break;
+  }
+  return s;
+}
+// v4: rigs: named groups of ink / tags / stamps that travel and tilt together (scene.rigs[name] = {pivot, moves, wobs})
+function rigAt(name, t) {
+  const R = (scene.rigs || {})[name]; if (!R) return null;
+  let dx = 0, dy = 0, r = 0;
+  for (const m of R.moves || []) { if (t <= m.t) continue; const u = bease(seg(t, m.t, m.t + m.d), m.a ?? 2, m.b ?? 2); dx += (m.dx || 0) * u; dy += (m.dy || 0) * u; r += (m.dr || 0) * u; }
+  for (const w of R.wobs || []) { const tau = t - w.t; if (tau <= 0 || tau > (w.len || 4)) continue; r += (w.amp ?? 2) * Math.exp(-(w.k ?? 1.4) * tau) * Math.sin(2 * Math.PI * (w.f ?? .8) * tau); }
+  const [px, py] = R.pivot || [0, 0]; return { px, py, dx, dy, r };
+}
+const rigsAt = (names, t) => (Array.isArray(names) ? names : [names]).map(n => rigAt(n, t)).filter(Boolean);
+function applyRig(x, names, t) { for (const g of rigsAt(names, t)) { x.translate(g.px + g.dx, g.py + g.dy); x.rotate(g.r * D2R); x.translate(-g.px, -g.py); } }
 function drawInk(x, e, t) {
+  if (e.rig || e.lvl) {   // v4: rigged ink is drawn in its rig's frame; lvl keys scale its opacity over time
+    const lv = e.lvl ? keyAt(e.lvl, t) : 1; if (lv <= 0.001) return null;
+    x.save(); if (e.rig) applyRig(x, e.rig, t); x.globalAlpha *= lv;
+    const tp = drawInk0(x, e, t); x.restore(); return e.rig ? null : tp;
+  }
+  return drawInk0(x, e, t);
+}
+function drawInk0(x, e, t) {
   const E = e.erase, a0 = x.globalAlpha;
   if (e.out != null && t > e.out) x.globalAlpha = a0 * (1 - seg(t, e.out, e.out + (e.outD || .4)));
   if (!E || t <= E.t) { const tp = drawInkCore(x, e, t); x.globalAlpha = a0; return tp; }
@@ -609,6 +658,7 @@ export function renderScene(canvas, t) {
     for (let i = 0; i < n; i++) { renderCore(canvas, t + (i / (n - 1) - .5) * SHUTTER); ax.globalAlpha = 1 / (i + 1); ax.drawImage(canvas, 0, 0); }
     const out = canvas.getContext('2d'); out.setTransform(1, 0, 0, 1, 0, 0); out.globalAlpha = 1; out.drawImage(acc, 0, 0);
   } else renderCore(canvas, t);
+  drawHud(canvas.getContext('2d'), t, k);
   drawSub(canvas.getContext('2d'), t, k);
 }
 function renderCore(canvas, t) {
@@ -649,6 +699,52 @@ function renderCore(canvas, t) {
   const comp = (cv, z) => { const b = dofBlur(c, z) * k; out.filter = b > .35 ? `blur(${b.toFixed(2)}px)` : 'none'; out.drawImage(cv, 0, 0); out.filter = 'none'; };
   comp(layers[0], 0); comp(layers[1], 10); comp(layers[2], 20); comp(layers[3], 70);
   lightOverlay(out, c, k, t);
+}
+
+// ---------------------------------------------------------------- v4: screen-space HUD (hook text, title, clock, end card)
+// scene.hud = [{kind: 'block', t0, t1, x (centre), y (top), w, pad, bg, bgA, rule, pop, lines: [{text, size, color, weight, track}]}, ...]
+// a line may be {clock: {ta, tb, from, to}} instead of text: mm:ss counting from `from` (s) at ta to `to` at tb
+const hudText = (l, t) => {
+  if (!l.clock) return l.text;
+  const C = l.clock, v = Math.max(0, lerp(C.from, C.to, seg(t, C.ta, C.tb))), s = Math.ceil(v - 1e-6);
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+};
+function drawHud(x, t, k) {
+  for (const b of scene.hud || []) {
+    if (t < b.t0 || (b.t1 != null && t >= b.t1)) continue;
+    const fi = b.fin ?? .2, fo = b.fout ?? .25, a = Math.min(fi > 0 ? seg(t, b.t0, b.t0 + fi) : 1, b.t1 != null && fo > 0 ? 1 - seg(t, b.t1 - fo, b.t1) : 1);
+    if (a <= 0) continue;
+    const sc = b.pop ? lerp(.86, 1, settle(seg(t, b.t0, b.t0 + .6) * .6, 14, 7)) : 1;
+    const pad = b.pad ?? 28, lines = b.lines || [];
+    const lh = l => l.size * (l.lh ?? 1.12), hgt = pad * 2 + lines.reduce((s, l) => s + lh(l), 0);
+    x.setTransform(k, 0, 0, k, 0, 0); x.translate(b.x ?? W / 2, b.y + hgt / 2); x.rotate((b.rot || 0) * D2R); x.scale(sc, sc); x.translate(0, -hgt / 2);
+    x.globalAlpha = a;
+    const w = b.w || 900;
+    if (b.bg !== null) {
+      x.save(); x.shadowColor = 'rgba(10,10,10,.28)'; x.shadowBlur = 18; x.shadowOffsetY = 5;
+      x.globalAlpha = a * (b.bgA ?? .9); x.fillStyle = b.bg || '#111318'; x.beginPath(); x.roundRect(-w / 2, 0, w, hgt, b.radius ?? 14); x.fill(); x.restore();
+      x.globalAlpha = a; if (b.rule) { x.fillStyle = INK(b.rule); x.fillRect(-w / 2, 0, w, b.ruleH ?? 10); }
+    }
+    let y = pad;
+    for (const l of lines) {
+      const txt = hudText(l, t); y += lh(l);
+      x.font = `${l.weight || 900} ${l.size}px ${l.font === 'mono' ? '"' + FONT.mono + '"' : FONT.sans}`; x.letterSpacing = `${l.track || 0}px`;
+      x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.fillStyle = INK(l.color || '#F4F1EB');
+      if (l.fit) { const mw = x.measureText(txt).width; if (mw > w - 2 * pad) { x.save(); x.scale((w - 2 * pad) / mw, 1); x.fillText(txt, 0, y - l.size * .2); x.restore(); } else x.fillText(txt, 0, y - l.size * .2); }
+      else x.fillText(txt, 0, y - l.size * .2);
+      x.letterSpacing = '0px';
+    }
+    x.globalAlpha = 1;
+  }
+}
+export function hudCheck() {   // every HUD line must fit inside its block
+  const out = [];
+  for (const b of scene.hud || []) for (const l of b.lines || []) {
+    mctx.font = `${l.weight || 900} ${l.size}px ${l.font === 'mono' ? '"' + FONT.mono + '"' : FONT.sans}`; mctx.letterSpacing = `${l.track || 0}px`;
+    const txt = l.clock ? '00:00' : l.text, wd = mctx.measureText(txt).width; mctx.letterSpacing = '0px';
+    out.push({ text: txt, w: Math.round(wd), max: (b.w || 900) - 2 * (b.pad ?? 28), ok: wd <= (b.w || 900) - 2 * (b.pad ?? 28) });
+  }
+  return out;
 }
 
 // ---------------------------------------------------------------- subtitles: bilingual, one line per language

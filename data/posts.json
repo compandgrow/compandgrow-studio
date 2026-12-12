@@ -686,9 +686,11 @@
    "media_url": "https://media.zernio.com/media/1796280184131_8d4a4a4c932f00b5_brain-03.mp4",
    "caption": "studio/films/brain-03/captions/main.txt",
    "cdn_ref": null,
-   "status": "scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session.",
-   "format_version": 4
+   "status": "published",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. | 2026-12-07 slot-planner: Zernio status published (posts_get); published_at + IG URL from data/performance/brain-03.json.",
+   "format_version": 4,
+   "published_at": "2026-12-04T00:29:13Z",
+   "instagram_url": "https://www.instagram.com/reel/DggavpfyW_E/"
   },
   {
    "id": "fact-07",
@@ -704,9 +706,11 @@
    "media_url": "https://media.zernio.com/media/1796280187940_e408eb3fca4cf025_fact-07.mp4",
    "caption": "studio/films/fact-07/captions/main.txt",
    "cdn_ref": null,
-   "status": "scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. Caption carries brain-03 answer (30 kg).",
-   "format_version": 4
+   "status": "published",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. Caption carries brain-03 answer (30 kg). | 2026-12-07 slot-planner: Zernio status published (posts_get); published_at + IG URL from data/performance/fact-07.json.",
+   "format_version": 4,
+   "published_at": "2026-12-05T00:30:01Z",
+   "instagram_url": "https://www.instagram.com/reel/Dgi_oets27V/"
   },
   {
    "id": "brain-04",
@@ -722,9 +726,11 @@
    "media_url": "https://media.zernio.com/media/1796280191053_ee690ab86de91b46_brain-04.mp4",
    "caption": "studio/films/brain-04/captions/main.txt",
    "cdn_ref": null,
-   "status": "scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session.",
-   "format_version": 4
+   "status": "published",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. | 2026-12-07 slot-planner: Zernio status published (posts_get); published_at + IG URL from data/performance/brain-04.json.",
+   "format_version": 4,
+   "published_at": "2026-12-06T00:29:45Z",
+   "instagram_url": "https://www.instagram.com/reel/DglkWT3iGec/"
   },
   {
    "id": "fact-08",
@@ -740,9 +746,11 @@
    "media_url": "https://media.zernio.com/media/1796280194933_27a93ca04a065506_fact-08.mp4",
    "caption": "studio/films/fact-08/captions/main.txt",
    "cdn_ref": null,
-   "status": "scheduled",
-   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session.",
-   "format_version": 4
+   "status": "published",
+   "note": "reviewer PASS 2026-11-23; media committed 01c8f22; Zernio storage upload blocked 2026-11-23 by session egress proxy: URLError 'Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)' for late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com. Not scheduled. | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. | 2026-12-07 slot-planner: confirmed scheduled in Zernio for 2026-12-08T00:28:00Z (posts_get). | 2026-12-12 slot-planner: Zernio status published (posts_get); published_at + IG URL from data/performance/raw/fact-08.json.",
+   "format_version": 4,
+   "published_at": "2026-12-08T00:29:15Z",
+   "instagram_url": "https://www.instagram.com/reel/Dgqt7H5TI-a/"
   },
   {
    "id": "time-chamber-full",
@@ -758,9 +766,11 @@
    "media_url": "https://media.zernio.com/media/1796280193634_f1f5e56a22e5b22f_time-chamber-full.mp4",
    "caption": "studio/films/time-chamber/captions/time-chamber-full.txt",
    "cdn_ref": null,
-   "status": "scheduled",
-   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session.",
-   "format_version": 4
+   "status": "published",
+   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. | 2026-12-07 slot-planner: Zernio status published (posts_get); published_at + IG URL from data/performance/_time-chamber-full.early.json.",
+   "format_version": 4,
+   "published_at": "2026-12-07T00:29:24Z",
+   "instagram_url": "https://www.instagram.com/reel/DgoJIlECtF9/"
   },
   {
    "id": "time-chamber-cut-real",
@@ -776,9 +786,11 @@
    "media_url": "https://media.zernio.com/media/1796280196454_e1e69ab1dfeaf30a_time-chamber-cut-real.mp4",
    "caption": "studio/films/time-chamber/captions/time-chamber-cut-real.txt",
    "cdn_ref": null,
-   "status": "scheduled",
-   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session.",
-   "format_version": 4
+   "status": "published",
+   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. | 2026-12-07 slot-planner: confirmed scheduled in Zernio for 2026-12-09T00:28:00Z (posts_get). | 2026-12-12 slot-planner: Zernio status published (posts_get); published_at + IG URL from data/performance/raw/time-chamber-cut-real.json.",
+   "format_version": 4,
+   "published_at": "2026-12-09T00:29:33Z",
+   "instagram_url": "https://www.instagram.com/reel/DgtSuYvuc1E/"
   },
   {
    "id": "time-chamber-cut-stamp",
@@ -786,7 +798,7 @@
    "kind": "cut",
    "hook_type": "stamp",
    "style": "exploded-teardown",
-   "label": "LONGHOUR cut: stamp moment (no slot yet)",
+   "label": "LONGHOUR cut: stamp moment (Wed Dec 9, in the brain_test slot)",
    "slot_pt": "2026-12-09 16:28",
    "scheduled_for": "2026-12-10T00:28:00Z",
    "zernio_post": "6b110fe01c3ee856b4fca257",
@@ -794,9 +806,11 @@
    "media_url": "https://media.zernio.com/media/1796280197960_066a19706bc78649_time-chamber-cut-stamp.mp4",
    "caption": "studio/films/time-chamber/captions/time-chamber-cut-stamp.txt",
    "cdn_ref": null,
-   "status": "scheduled",
-   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session.",
-   "format_version": 4
+   "status": "published",
+   "note": "reviewer PASS 2026-11-23 (round 2); Zernio storage upload blocked by session egress proxy (403 to *.r2.cloudflarestorage.com) | Nov 30: still not scheduled, Zernio storage PUT refused by proxy (403), 4th week. | Dec 3: uploaded + scheduled from a manual session. | 2026-12-07 slot-planner: confirmed scheduled in Zernio for 2026-12-10T00:28:00Z (posts_get). Sits in the v5 Wed brain_test slot (no brain test this Wed). | 2026-12-12 slot-planner: Zernio status published (posts_get); published_at + IG URL from data/performance/raw/time-chamber-cut-stamp.json.",
+   "format_version": 4,
+   "published_at": "2026-12-10T00:29:17Z",
+   "instagram_url": "https://www.instagram.com/reel/Dgv3hJXBakQ/"
   }
  ]
 }

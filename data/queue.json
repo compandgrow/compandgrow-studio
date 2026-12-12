@@ -1,234 +1,275 @@
 {
- "generated_at": "2026-11-23T09:00:00-08:00",
- "window": "2026-11-23 .. 2026-12-06 PT, one post/day 16:28 PT (00:28 UTC next day, PST); format v4 day map (Wed+Sat brain-test trial through Nov 28); style test motion3d Nov 23 - Dec 6 (2 facts + 2 brain tests/week in motion3d, rest cards)",
- "zernio_check": "2026-11-23: posts_list (50, unfiltered), posts_list_failed (0), posts_get on 6afd5a67..7d68 (published, sched 2026-11-23T00:28Z), 6afd5a6c..31ce, 6afd5a70..305d, 6afd5a73..3077 (scheduled 11-24/11-25/11-27 00:28Z). Zernio reachable. accounts_get_account_health NOT run: call_tool/search_tools not available to slot-planner this run; account posted successfully at 00:29Z Nov 23. Football posts in list belong to another account (not_ours/ignored).",
+ "generated_at": "2026-12-11T22:10:00-08:00",
+ "window": "2026-12-12 16:28 .. 2026-12-26 16:28 PT, one post/day 16:28 PT (00:28 UTC next day); v5 day map (Sun film, Mon+Fri fact, Tue cut, Wed+Sat brain_test, Thu fact/answer story). Dec 10-11 listed as missed history.",
+ "zernio_check": "2026-12-12 06:10Z: posts_list account 6ad2b0ba41b89dd24d24a501 from 2026-11-27 (8, all published, last = time-chamber-cut-stamp 2026-12-10T00:29Z), posts_list status=scheduled (0), posts_list_failed (0), posts_get on 3 latest. accounts_get_account_health NOT run (call_tool not exposed to slot-planner); account posted OK Dec 10.",
  "slots": [
   {
-   "slot_pt": "2026-11-23 16:28",
-   "day": "Mon",
-   "kind": "fact",
-   "state": "filled",
-   "post_id": "fact-06",
-   "zernio_post": "6afd5a6c12dd14849e5731ce",
-   "style": "cards",
-   "piece_state": "scheduled 2026-11-24T00:28Z (Pitch Drop). Caption lacks brain-02 answer, see repair."
-  },
-  {
-   "slot_pt": "2026-11-24 16:28",
-   "day": "Tue",
-   "kind": "cut",
-   "state": "filled",
-   "post_id": "lifter-cut-real",
-   "zernio_post": "6afd5a70706dadb5ea2d305d",
-   "style": "exploded-teardown",
-   "piece_state": "scheduled 2026-11-25T00:28Z (STILLWING this_was_real cut)"
-  },
-  {
-   "slot_pt": "2026-11-25 16:28",
-   "day": "Wed",
-   "kind": "brain_test",
-   "state": "open",
-   "post_id": "brain-03",
-   "zernio_post": null,
-   "style": "motion3d",
-   "piece_state": "TO MAKE: brain test #3 (trial week 2; type not yet used, e.g. track/memory/count). Answer goes in Thu fact-04 caption or pinned comment."
-  },
-  {
-   "slot_pt": "2026-11-26 16:28",
+   "slot_pt": "2026-12-10 16:28",
    "day": "Thu",
    "kind": "fact (answer story)",
-   "state": "filled",
-   "post_id": "fact-04",
-   "zernio_post": "6afd5a73706dadb5ea2d3077",
-   "style": "cards",
-   "piece_state": "scheduled 2026-11-27T00:28Z (Bagger 288). Caption must gain brain-03 answer once brain-03 exists, see repair."
+   "state": "missed",
+   "post_id": null,
+   "zernio_post": null,
+   "piece_state": "went out empty: nothing scheduled in Zernio (fact-09 FIX x2, upload blocked). Past; not reschedulable."
   },
   {
-   "slot_pt": "2026-11-27 16:28",
+   "slot_pt": "2026-12-11 16:28",
    "day": "Fri",
    "kind": "fact",
-   "state": "open",
-   "post_id": "fact-07",
+   "state": "missed",
+   "post_id": null,
    "zernio_post": null,
-   "style": "motion3d",
-   "piece_state": "TO MAKE: fact short; suggest STILLWING follow-up #1 (true ion-wind / ionocraft history) per 5x-median rule (within 7 days of Nov 22)."
+   "piece_state": "went out empty: nothing scheduled in Zernio (upload blocked). Past; not reschedulable."
   },
   {
-   "slot_pt": "2026-11-28 16:28",
+   "slot_pt": "2026-12-12 16:28",
    "day": "Sat",
    "kind": "brain_test",
    "state": "open",
-   "post_id": "brain-04",
+   "post_id": "brain-05",
    "zernio_post": null,
-   "style": "motion3d",
-   "piece_state": "TO MAKE: brain test #4 (last of trial). Answer in film #7 caption Sun Nov 29."
+   "piece_state": "READY (reviewer PASS 2026-12-07): pipe maze, answer C. Media studio/films/brain-05/out/brain-05.mp4 (limit true peak to -1.5 dBTP in media/ copy); caption captions/main.txt. Answer (captions/answer.txt) goes in the Sun Dec 13 caption. Must be uploaded+scheduled before 2026-12-13T00:28Z.",
+   "scheduled_for_utc": "2026-12-13T00:28:00Z"
   },
   {
-   "slot_pt": "2026-11-29 16:28",
+   "slot_pt": "2026-12-13 16:28",
    "day": "Sun",
    "kind": "film",
    "state": "open",
-   "post_id": "time-chamber-full",
+   "post_id": "gyro-monorail-full",
    "zernio_post": null,
-   "style": "board (anchor) or next test style",
-   "piece_state": "TO MAKE: film #7 weather-steering array (topic queue 7). Not started. Caption carries brain-04 answer.",
-   "note": "film #7 switched to time-slowing chamber LONGHOUR (exploded-teardown test #2); weather array deferred pending Jazzy"
+   "piece_state": "TO MAKE: PLUMBLINE scripted only (no VO, no render, no review). AT RISK for Dec 14 00:28Z: needs TTS + storyboard + ~45 min render + mix + reviewer + upload. Caption must append brain-05 answer. Fallback if not ready: see notes.",
+   "scheduled_for_utc": "2026-12-14T00:28:00Z"
   },
   {
-   "slot_pt": "2026-11-30 16:28",
+   "slot_pt": "2026-12-14 16:28",
    "day": "Mon",
-   "kind": "fact",
-   "state": "open",
-   "post_id": "fact-08",
-   "zernio_post": null,
-   "style": "cards",
-   "piece_state": "TO MAKE: fact short (cards side of style test)."
-  },
-  {
-   "slot_pt": "2026-12-01 16:28",
-   "day": "Tue",
-   "kind": "cut",
-   "state": "open",
-   "post_id": "time-chamber-cut-real",
-   "zernio_post": null,
-   "style": "film #7 style",
-   "piece_state": "TO MAKE: film #7 this_was_real cut (Tue hook per format.json)."
-  },
-  {
-   "slot_pt": "2026-12-02 16:28",
-   "day": "Wed",
-   "kind": "brain_test (trial verdict pending)",
-   "state": "open",
-   "post_id": "brain-05",
-   "zernio_post": null,
-   "style": "motion3d",
-   "piece_state": "TO MAKE: brain test #5 if analyst keeps brain tests after the Nov 28 trial; else real-or-fake game-03 (answer held back)."
-  },
-  {
-   "slot_pt": "2026-12-03 16:28",
-   "day": "Thu",
-   "kind": "fact (answer story)",
-   "state": "open",
-   "post_id": "fact-09",
-   "zernio_post": null,
-   "style": "motion3d",
-   "piece_state": "TO MAKE: fact short carrying Wed answer (or game-03 reveal story)."
-  },
-  {
-   "slot_pt": "2026-12-04 16:28",
-   "day": "Fri",
    "kind": "fact",
    "state": "open",
    "post_id": "fact-10",
    "zernio_post": null,
-   "style": "motion3d",
-   "piece_state": "TO MAKE: fact short."
+   "piece_state": "READY (PASS round 2): Chicago raising, 6,000 jacks. Media studio/films/fact-10/out/fact-10.mp4.",
+   "scheduled_for_utc": "2026-12-15T00:28:00Z"
   },
   {
-   "slot_pt": "2026-12-05 16:28",
-   "day": "Sat",
-   "kind": "brain_test / cut",
+   "slot_pt": "2026-12-15 16:28",
+   "day": "Tue",
+   "kind": "cut",
    "state": "open",
-   "post_id": "lifter-cut-stamp",
+   "post_id": "gyro-monorail-cut-real",
    "zernio_post": null,
-   "style": "exploded-teardown",
-   "piece_state": "PROPOSED: STILLWING part-2 stamp cut (caption studio/films/lifter/captions/lifter-cut-stamp.txt exists, no media yet) as 5x-median follow-up after brain trial ends; otherwise brain-06. Wed brain answer must then go via pinned comment."
+   "piece_state": "TO MAKE: PLUMBLINE this_was_real cut (cut_real.py, audio/cut-lines.json ready; needs the film render first).",
+   "scheduled_for_utc": "2026-12-16T00:28:00Z"
   },
   {
-   "slot_pt": "2026-12-06 16:28",
+   "slot_pt": "2026-12-16 16:28",
+   "day": "Wed",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": "brain-06",
+   "zernio_post": null,
+   "piece_state": "READY (PASS): gear train + crossed belt, answer ANTICLOCKWISE (B). Media studio/films/brain-06/out/brain-06.mp4 (true peak to -1.5 dBTP). Answer in Thu Dec 17 caption.",
+   "scheduled_for_utc": "2026-12-17T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-17 16:28",
+   "day": "Thu",
+   "kind": "fact (answer story)",
+   "state": "open",
+   "post_id": "fact-11",
+   "zernio_post": null,
+   "piece_state": "READY (PASS round 2): Mulberry harbours. Before scheduling, append brain-06's answer (studio/films/brain-06/captions/answer.txt) to studio/films/fact-11/captions/main.txt.",
+   "scheduled_for_utc": "2026-12-18T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-18 16:28",
+   "day": "Fri",
+   "kind": "fact",
+   "state": "open",
+   "post_id": "fact-09 or fact-12",
+   "zernio_post": null,
+   "piece_state": "fact-09 (Indiana Bell rotation) is FIX x2, escalated to Jazzy; use it only if fixed (drop storey count) + PASS. Otherwise TO MAKE fact-12.",
+   "scheduled_for_utc": "2026-12-19T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-19 16:28",
+   "day": "Sat",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": "brain-07",
+   "zernio_post": null,
+   "piece_state": "TO MAKE brain-07; answer in Sun Dec 20 film caption.",
+   "scheduled_for_utc": "2026-12-20T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-20 16:28",
    "day": "Sun",
    "kind": "film",
    "state": "open",
-   "post_id": "film8-full",
+   "post_id": "film-09",
    "zernio_post": null,
-   "style": "TBD",
-   "piece_state": "TO MAKE (next run is fine): film #8 time-slowing chamber (topic queue 8). Caption carries any Sat answer."
+   "piece_state": "TO MAKE film #9 (topic-scout: queue #8 weather array needs Jazzy, #9 vortex near never-list, #10 helmet fails visible-act rule; pick a new visible-device topic). Caption carries brain-07 answer.",
+   "scheduled_for_utc": "2026-12-21T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-21 16:28",
+   "day": "Mon",
+   "kind": "fact",
+   "state": "open",
+   "post_id": "fact-13",
+   "zernio_post": null,
+   "piece_state": "TO MAKE",
+   "scheduled_for_utc": "2026-12-22T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-22 16:28",
+   "day": "Tue",
+   "kind": "cut",
+   "state": "open",
+   "post_id": "film-09-cut-real",
+   "zernio_post": null,
+   "piece_state": "TO MAKE: film #9 this_was_real cut",
+   "scheduled_for_utc": "2026-12-23T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-23 16:28",
+   "day": "Wed",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": "brain-08",
+   "zernio_post": null,
+   "piece_state": "TO MAKE; answer in Thu Dec 24 caption",
+   "scheduled_for_utc": "2026-12-24T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-24 16:28",
+   "day": "Thu",
+   "kind": "fact (answer story)",
+   "state": "open",
+   "post_id": "fact-14",
+   "zernio_post": null,
+   "piece_state": "TO MAKE; carries brain-08 answer (Christmas Eve)",
+   "scheduled_for_utc": "2026-12-25T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-25 16:28",
+   "day": "Fri",
+   "kind": "fact",
+   "state": "open",
+   "post_id": "fact-15",
+   "zernio_post": null,
+   "piece_state": "TO MAKE (Christmas Day)",
+   "scheduled_for_utc": "2026-12-26T00:28:00Z"
+  },
+  {
+   "slot_pt": "2026-12-26 16:28",
+   "day": "Sat",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": "brain-09",
+   "zernio_post": null,
+   "piece_state": "TO MAKE; answer in Sun Dec 27 film #10 caption",
+   "scheduled_for_utc": "2026-12-27T00:28:00Z"
   }
  ],
  "make": {
   "film": {
-   "topic": "Weather-steering array (fictional program only; never tie to a real storm)",
-   "slug": "film7",
-   "style": "board (anchor) unless style plan says a test film is due",
-   "for_slot": "2026-11-29 16:28"
+   "topic": "Gyroscopic monorail (PLUMBLINE)",
+   "slug": "gyro-monorail",
+   "style": "board",
+   "for_slot": "2026-12-13 16:28",
+   "status": "scripted (FACTS, TREATMENT, lines.json, subs, _gen_film.py, captions); not voiced, not rendered",
+   "caption_add": "brain-05 answer from studio/films/brain-05/captions/answer.txt"
   },
-  "next_film": {
-   "topic": "Time-slowing chamber",
-   "slug": "film8",
-   "style": "TBD",
-   "for_slot": "2026-12-06 16:28",
-   "note": "get-ahead, can be next Monday's run"
+  "film_get_ahead": {
+   "topic": "film #9: topic-scout to pick (visible impossible act on frame 0; avoid queue #8-#10 issues)",
+   "for_slot": "2026-12-20 16:28"
   },
   "cuts": [
    {
-    "film": "film7",
+    "film": "gyro-monorail",
     "hook_type": "this_was_real",
-    "for_slot": "2026-12-01 16:28"
+    "for_slot": "2026-12-15 16:28"
    },
    {
-    "film": "lifter",
-    "hook_type": "stamp",
-    "for_slot": "2026-12-05 16:28",
-    "note": "STILLWING follow-up (5x median); Sat stamp per hook_order_by_day"
+    "film": "film-09",
+    "hook_type": "this_was_real",
+    "for_slot": "2026-12-22 16:28"
    }
   ],
   "facts": [
    {
-    "id": "fact-07",
-    "for_slot": "2026-11-27 16:28",
-    "style": "motion3d",
-    "note": "suggest STILLWING/ion-wind follow-up topic"
+    "id": "fact-12",
+    "for_slot": "2026-12-18 16:28",
+    "note": "only if fact-09 is not fixed+PASS"
    },
    {
-    "id": "fact-08",
-    "for_slot": "2026-11-30 16:28",
-    "style": "cards"
+    "id": "fact-13",
+    "for_slot": "2026-12-21 16:28"
    },
    {
-    "id": "fact-09",
-    "for_slot": "2026-12-03 16:28",
-    "style": "motion3d",
-    "note": "answer story for Wed Dec 2"
+    "id": "fact-14",
+    "for_slot": "2026-12-24 16:28",
+    "note": "answer story: carries brain-08 answer"
    },
    {
-    "id": "fact-10",
-    "for_slot": "2026-12-04 16:28",
-    "style": "motion3d"
+    "id": "fact-15",
+    "for_slot": "2026-12-25 16:28"
    }
   ],
   "brain_tests": [
    {
-    "id": "brain-03",
-    "for_slot": "2026-11-25 16:28",
-    "style": "motion3d"
+    "id": "brain-07",
+    "for_slot": "2026-12-19 16:28",
+    "answer_in": "Dec 20 film caption"
    },
    {
-    "id": "brain-04",
-    "for_slot": "2026-11-28 16:28",
-    "style": "motion3d"
+    "id": "brain-08",
+    "for_slot": "2026-12-23 16:28",
+    "answer_in": "Dec 24 fact-14"
    },
+   {
+    "id": "brain-09",
+    "for_slot": "2026-12-26 16:28",
+    "answer_in": "Dec 27 film caption"
+   }
+  ],
+  "ready_to_schedule": [
    {
     "id": "brain-05",
-    "for_slot": "2026-12-02 16:28",
-    "style": "motion3d",
-    "note": "or game-03 if the trial verdict restores real-or-fake"
+    "for_slot": "2026-12-12 16:28"
+   },
+   {
+    "id": "fact-10",
+    "for_slot": "2026-12-14 16:28"
+   },
+   {
+    "id": "brain-06",
+    "for_slot": "2026-12-16 16:28"
+   },
+   {
+    "id": "fact-11",
+    "for_slot": "2026-12-17 16:28",
+    "todo": "append brain-06 answer to caption"
    }
   ],
   "game": null,
   "reveal": null,
-  "kit": "studio/kits/motion3d does not exist yet; must be built before brain-03 (due Wed Nov 25)."
+  "priority_order": [
+   "0. upload+schedule ready pieces from a session that reaches Zernio storage: brain-05 (before Dec 13 00:28Z), fact-10, brain-06, fact-11 (+brain-06 answer); commit media to media/2026-w50/ (limit brain true peak -1.5 dBTP)",
+   "1. PLUMBLINE film: TTS, storyboard, render, mix, review (Dec 13)",
+   "2. PLUMBLINE this_was_real cut (Dec 15)",
+   "3. fact-09 Jazzy decision/fix, else fact-12 (Dec 18)",
+   "4. brain-07 (Dec 19)",
+   "5. film #9 topic + film (Dec 20)",
+   "6. fact-13 (Dec 21)",
+   "7. film #9 cut (Dec 22)",
+   "8. brain-08 (Dec 23)",
+   "9. fact-14 answer story (Dec 24)",
+   "10. fact-15 (Dec 25)",
+   "11. brain-09 (Dec 26)"
+  ]
  },
- "repair": [
-  {
-   "post_id": "brain-02",
-   "zernio_post": "6afd5a64363422ec8e12b31c",
-   "reason": "Answer (10 turns: 3x40/12) was due Nov 22. posts.json says STILLWING caption carries it, but local lifter-full.txt does not and Zernio content is truncated. Publisher: check the live STILLWING caption; if missing, pin a comment on brain-02 now and/or add it to fact-06 caption (posts_update before 2026-11-24T00:28Z)."
-  },
-  {
-   "post_id": "fact-04",
-   "zernio_post": "6afd5a73706dadb5ea2d3077",
-   "reason": "Thu answer-story slot: add brain-03 answer line to caption (posts_update) after brain-03 is made, before 2026-11-27T00:28Z."
-  }
- ],
- "notes": "No failed posts. lifter-full published (posts.json updated). STILLWING best Reel (1,188 views at 15 h): 5x-median rule asks 2 follow-ups within 7 days + part-2 cut; only Fri Nov 27 is open inside 7 days, so fact-07 on ion wind + lifter-cut-stamp Sat Dec 5 (after brain trial). Week-6 check (~Nov 27): if <500 followers, rethink format with Jazzy."
+ "repair": [],
+ "notes": "UPLOAD STILL BLOCKED in this session (proxy 403 on Zernio storage host): nothing scheduled from here. Zernio has 0 scheduled posts for @compandgrow; every slot from Dec 12 is empty until a session that can upload runs. Dec 10 and Dec 11 slots were missed (nothing scheduled). Dec 7-9 posts (fact-08, LONGHOUR cut-real, cut-stamp) confirmed published; posts.json updated with published_at + IG URLs. PLUMBLINE fallback if not PASS before Dec 14 00:28Z: leave Sun Dec 13 empty rather than ship unreviewed; put the brain-05 answer in the next post's caption (fact-10, Mon Dec 14) and slide PLUMBLINE to Sun Dec 20 with its cut on Tue Dec 22 (film #9 then moves to Dec 27). Do not move fact-10 to Sunday (would break Mon fact). Ready pieces sit unscheduled since 2026-12-07 PASS. format.json cutdowns.hook_order_by_day still lists Sat=stamp although Sat is brain_test under v5 (stamp cuts have no slot). No failed posts, no repairs."
 }
