@@ -69,11 +69,12 @@ Launch posts (Nov 4-5): game "pigeon" (Wed 10:28), fact #1 ball lightning in a l
 6. ~~Antigravity "lifter" — STILLWING~~ (rendered + PASS Nov 9 for Sun Nov 15; scheduling blocked, see Open work)
 6b. STILLWING published Nov 23 00:29Z: breakout (1,188 views at 15 h, 36% skip, best shares+saves).
 7. ~~Time-slowing chamber — LONGHOUR~~ (exploded-teardown test #2; rendered + PASS Nov 23 for Sun Nov 29; not scheduled: upload blocked)
+7b. ~~Gyro monorail — PLUMBLINE~~ (board; rendered + PASS Dec 12 for Sun Dec 13; not scheduled: upload blocked)
 8. Weather-steering array (fictional program only; never tie to a real storm). Deferred Nov 23: comments likely to tie it to real storms / weather-control conspiracies — ask Jazzy first.
 9. Bermuda "vortex engine"
 10. Mind-reading helmet
 
-**Fact shorts used:** ball lightning, Camp Century, Project Pigeon, Kola borehole, Bagger 288, bat bombs, pitch drop, MIT ion-wind plane (fact-07), Gravity Probe B spheres (fact-08).
+**Fact shorts used:** ball lightning, Camp Century, Project Pigeon, Kola borehole, Bagger 288, bat bombs, pitch drop, MIT ion-wind plane (fact-07), Gravity Probe B spheres (fact-08), Indiana Bell rotation (fact-09, FIX, escalated), Chicago raising (fact-10), Mulberry harbours (fact-11).
 **Fact-short topic pool (true, sourced):** WWII/Cold War oddities (Project Pigeon, Habakkuk, bat bombs), lab science that sounds like sci-fi, failed megaprojects, record machines, weird patents. Avoid weapons-of-mass-harm detail and anything near the never-list.
 
 **Never:** real health/vaccine claims, real elections, real disasters blamed on a device, real named people as villains, club/brand logos.
@@ -126,9 +127,24 @@ Media URLs: everything scheduled before Oct 26 was pinned to commits (7ccc99c, 5
 | Sat Nov 28 | BRAIN TEST #4 pipe flow (answer 50 L, in film caption) | — | media/2026-w48/brain-04.mp4 | READY (PASS); not scheduled Nov 23: upload host blocked (proxy 403) |
 | Mon Nov 30 | FACT #8 Gravity Probe B spheres | — | media/2026-w49/fact-08.mp4 | READY (PASS); not scheduled Nov 23: upload host blocked (proxy 403) |
 
+| Mon Dec 7 | FACT #8 Gravity Probe B spheres | 6b110fd8d43948d384845fbe | media/2026-w49/fact-08.mp4 | published Dec 8 00:29Z (130 views, 38% skip) |
+| Tue Dec 8 | LONGHOUR cut: this was real | 6b110fdc1c3ee856b4fca245 | media/2026-w49/time-chamber-cut-real.mp4 | published Dec 9 00:29Z (147 views) |
+| Wed Dec 9 | LONGHOUR cut: stamp (in brain slot) | 6b110fe01c3ee856b4fca257 | media/2026-w49/time-chamber-cut-stamp.mp4 | published Dec 10 00:29Z (112 views, 41% skip) |
+| Thu Dec 10 / Fri Dec 11 | — | — | — | MISSED (nothing scheduled: upload blocked Dec 7) |
+| Sat Dec 12 | BRAIN TEST #5 pipe maze (answer C) | — | media/2026-w50/brain-05.mp4 | READY (PASS); not scheduled Dec 12: upload blocked |
+| Sun Dec 13 | PLUMBLINE full film (board, 95.3 s) | — | media/2026-w50/gyro-monorail-full.mp4 | READY (PASS); not scheduled: upload blocked |
+| Mon Dec 14 | FACT #10 Chicago raising | — | media/2026-w50/fact-10.mp4 | READY (PASS); not scheduled: upload blocked |
+| Tue Dec 15 | PLUMBLINE cut: this was real | — | media/2026-w51/gyro-monorail-cut-real.mp4 | READY (PASS); not scheduled: upload blocked |
+| Wed Dec 16 | BRAIN TEST #6 gears + crossed belt (answer ANTICLOCKWISE) | — | media/2026-w50/brain-06.mp4 | READY (PASS); not scheduled: upload blocked |
+| Thu Dec 17 | FACT #11 Mulberry harbours (+ brain-06 answer) | — | media/2026-w50/fact-11.mp4 | READY (PASS); not scheduled: upload blocked |
+
 **Not ours:** 5 Reels went out on @compandgrow Oct 24–25 that this studio did not make or schedule (Tesla/J.P. Morgan "wrong timeline", Google Street View Wi-Fi, "Digital Twin" mind control, Soviet "Dead Hand", Ekranoplan). Off-format and conspiracy-flavoured; the "Digital Twin" one mentions voting. Raised with Jazzy Oct 26. Their numbers (15–46 s, 29–191 views) are kept out of style/hook comparisons.
 
 ## Open work
+- **Upload blocked again (Dec 12, 5th time):** Zernio presigned URL issued, PUT to late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com refused by the scheduled session's proxy (403 "this session's network settings don't allow this host"). The Dec 3 allow-list fix did not reach scheduled runs. Nothing in Zernio after Dec 10 00:29Z; Dec 10 + 11 missed. 6 PASS Reels ready (data/posts.json ready_not_scheduled): brain-05, PLUMBLINE full, fact-10, PLUMBLINE cut-real, brain-06, fact-11. Order matters: brain-05's answer (studio/films/brain-05/captions/answer-line.txt) goes in the caption of the post after it; brain-06 must post the day before fact-11 (its answer is in fact-11's caption). Fix: Jazzy allows the host under claude.ai Settings > Capabilities (or org Capabilities), or uploads from a live session.
+- **fact-09 escalated (Dec 7):** 2 FIX rounds. Remaining fix: drop "8 STOREYS" from beat-1 chip and "8-storey" from caption (sources say 7 vs 8). Needs Jazzy's OK for a 3rd round or drop it.
+- **Still to make (queue.json):** brain-07 (Dec 19), film #9 (Dec 20; new topic needed: #8 needs Jazzy, #9 near never-list, #10 invisible), fact-12..15, brain-08/09. Analyst queued v6: exploded-teardown as film anchor, drop motion3d test.
+- **Tooling:** mux.sh needs ffmpeg >= 7 (use imageio_ffmpeg's 7.0.2 binary); that binary lacks drawtext, so cut_real.py needs system ffmpeg 6.1 for drawtext steps.
 - **Upload blocked again (Nov 30, 4th week):** presigned URL issued, PUT to late-media.*.r2.cloudflarestorage.com refused by the egress proxy (403 "no rule or network setting allows this host"). Nothing posted since Thu Nov 26; Nov 27-30 slots empty; nothing scheduled in Zernio for the next 14 days. 7 PASSed Reels still waiting (brain-03, fact-07, brain-04, LONGHOUR full, fact-08, LONGHOUR cut-real, LONGHOUR cut-stamp), enough for a full week. No new Reels made this run (backlog already covers the next 7 slots). Fix needs Jazzy: allow *.r2.cloudflarestorage.com for this scheduled task's environment. Week-6 check failed (20 followers vs 500): rethink format with Jazzy. Analyst recommendation (learnings.md, not applied): no year in fact-short hooks/first beats.
 - **Upload blocked again (Nov 23, 3rd time):** egress proxy refused Zernio storage (late-media.*.r2.cloudflarestorage.com, 403 "no rule or network setting allows this host"). 7 Reels rendered + reviewer PASS but NOT scheduled (data/posts.json status ready_not_scheduled): brain-03 (Wed Nov 25), fact-07 (Fri 27), brain-04 (Sat 28), LONGHOUR full (Sun 29), fact-08 (Mon 30), LONGHOUR cut-real (Tue Dec 1), LONGHOUR cut-stamp (no slot). Fix needs Jazzy: allow *.r2.cloudflarestorage.com for this scheduled task's environment. When it posts: put brain-03's answer (studio/films/brain-03/captions/answer.txt) into fact-04's caption (post 6afd5a73706dadb5ea2d3077, Thu Nov 26) — not done while brain-03 is unscheduled. brain-04's answer is in the LONGHOUR caption.
 - **motion3d style test not started (Nov 23):** kit not built this run; all 4 shorts shipped in cards. Test window Nov 23 - Dec 6 slips a week.

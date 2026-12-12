@@ -14,7 +14,7 @@ LIB = os.environ['LIB']; sys.path.insert(0, LIB)
 from core.audio.sfx import SR, hp, compress, add
 REPO = os.environ.get('REPO', '/home/claude/compandgrow-studio')
 SEGS = [(10.80, 23.78), (26.90, 40.25)]
-FULL = os.path.join(HERE, 'gyro-monorail.mp4')
+FULL = os.path.join(OUT, 'gyro-monorail.mp4')
 FONT = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 def run(c): r = subprocess.run(c, capture_output=True, text=True); r.returncode and sys.exit(r.stderr[-3000:]); return r.stderr
 def lufs(path, ss=None, to=None):
@@ -46,15 +46,15 @@ for i, (a, b) in enumerate(SEGS, 1):
     fc.append(f'[1:v]trim={a}:{b},setpts=PTS-STARTPTS,format=yuv420p[v{i}]')
     fc.append(f'[1:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.06,afade=t=out:st={d - .12:.3f}:d=0.12[a{i}]'); tot += d
 fc.append('[v0][a0][v1][a1][v2][a2]concat=n=3:v=1:a=1[vc][ac]')
-en = f"enable='gte(t,{tot - 3.0:.3f})'"; y0 = 1200
-ask = (f"[vc]drawbox=x=70:y={y0}:w=940:h=230:color=0xFBFAF6@0.96:t=fill:{en},drawbox=x=70:y={y0}:w=940:h=10:color=0xE8761C@1:t=fill:{en},"
-       f"drawtext=fontfile={FONT}:text='HOW LONG A CABLE WOULD YOU CROSS?':fontsize=50:fontcolor=0x23272E:x=(w-tw)/2:y={y0 + 48}:{en},"
+en = f"enable='between(t,{tot - 3.0:.3f},{tot - 1.5 / 24:.3f})'"; y0 = 1200  # ask off on the last frame: the end card holds that frame and must not show the ask under it
+ask = (f"[vc]drawbox=x=90:y={y0}:w=900:h=230:color=0xFBFAF6@0.96:t=fill:{en},drawbox=x=90:y={y0}:w=900:h=10:color=0xE8761C@1:t=fill:{en},"
+       f"drawtext=fontfile={FONT}:text='HOW LONG A CABLE WOULD YOU CROSS?':fontsize=42:fontcolor=0x23272E:x=(w-tw)/2:y={y0 + 48}:{en},"
        f"drawtext=fontfile={FONT}:text='COMMENT A NUMBER (M)':fontsize=58:fontcolor=0xE8761C:x=(w-tw)/2:y={y0 + 132}:{en}[v]")
 fc.append(ask)
 inter = os.path.join(OUT, 'cut-real-inter.mov')
 run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(OUT, 'cut0.mov'), '-i', FULL, '-filter_complex', ';'.join(fc), '-map', '[v]', '-map', '[ac]',
      '-c:v', 'libx264', '-crf', '10', '-preset', 'medium', '-r', '24', '-c:a', 'pcm_s16le', inter])
 final = os.path.join(OUT, 'gyro-monorail-cut-real.mp4')
-r = subprocess.run(['python3', os.path.join(REPO, 'studio/tools/cutdown.py'), inter, final, f'0:{tot:.3f}', '--line2', 'on @compandgrow · FOLLOW'], capture_output=True, text=True)
+r = subprocess.run(['python3', os.path.join(REPO, 'studio/tools/cutdown.py'), inter, final, f'0:{tot:.3f}', '--card-y', str(y0), '--line2', 'on @compandgrow · FOLLOW'], capture_output=True, text=True)
 print(r.stdout, r.stderr[-1500:])
 print('cut', round(tot + 2.2, 2), 's · segments', SEGS, '· seg0', XD)

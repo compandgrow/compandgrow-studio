@@ -1,0 +1,52 @@
+[
+  {
+    "post_id": "gyro-monorail-cut-real",
+    "hook_type": "this_was_real",
+    "slot_pt": "2026-12-15 16:28",
+    "lines": [
+      "x1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c7",
+      "c8",
+      "c9",
+      "d1"
+    ],
+    "segments": [
+      "cut0:0:4.589",
+      "10.80:23.78",
+      "26.90:40.25"
+    ],
+    "segments_note": "Cut 2026-12-12 by cut_real.py. Segment 0 is cut-only: scenes/film-cut.json rendered to out/cut0.mp4 (the film's opening car with the plate A REAL 22-TON TRAIN / BALANCED ON ONE RAIL over the burned hook text, plus VO x1, levelled to the film's opening). Segments 1-2 are film times: c2 (10.95) to c5 end, then c7 (27.0) to d1 end (d2 at 40.35). The comment ask is on the last 3 s of segment 2 and goes off on the final frame, so it is not frozen under the end card. Then the 2.2 s end card at card-y 1200, the same box as the ask.",
+    "duration_s": 33.1,
+    "first_line": "A real twenty-two-ton train, balanced on one rail.",
+    "on_screen_ask": "HOW LONG A CABLE WOULD YOU CROSS? / COMMENT A NUMBER (M)",
+    "file": "media/2026-w51/gyro-monorail-cut-real.mp4",
+    "caption": "studio/films/gyro-monorail/captions/gyro-monorail-cut-real.txt",
+    "end_card": [
+      "FULL BRIEFING",
+      "on @compandgrow · FOLLOW"
+    ],
+    "loudness": "-13.7 LUFS, true peak -1.7 dBTP"
+  },
+  {
+    "post_id": "gyro-monorail-full",
+    "hook_type": "film",
+    "slot_pt": "2026-12-13 16:28",
+    "segments": [
+      "0:95.29"
+    ],
+    "first_line": "This twenty-two-ton train stands on one rail.",
+    "caption": "studio/films/gyro-monorail/captions/gyro-monorail-full.txt",
+    "caption_note": "Carries the brain-05 answer (Sat Dec 12 pipe test) as the line before the follow line.",
+    "end_card": [
+      "NEXT CASE SUNDAY",
+      "FOLLOW @compandgrow"
+    ],
+    "file": "media/2026-w50/gyro-monorail-full.mp4",
+    "duration_s": 95.3,
+    "loudness": "-14.0 LUFS, true peak -2.9 dBTP"
+  }
+]

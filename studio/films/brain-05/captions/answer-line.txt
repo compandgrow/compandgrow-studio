@@ -1,0 +1,1 @@
+Yesterday's pipe test: C. From the tap the pipe goes left, down, right, down, back left, down, then right across to C, going straight through all 7 crossings without turning at one.

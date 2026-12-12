@@ -165,11 +165,11 @@ tc3 = snap(T['c3'] + .1)
 for i, (hx, hy) in enumerate(((2215, 960), (2325, 1060))):
     hand = R([[hx, hy], [hx + 40, hy - 50], [hx + 75, hy - 40], [hx + 70, hy + 10], [hx + 110, hy - 10], [hx + 120, hy + 25], [hx + 60, hy + 75], [hx, hy + 60], [hx - 20, hy + 30], [hx, hy]])
     line(f'hand{i}', hand, round(tc3 + .15 * i, 3), d=.3, lw=8, color='graphite')
-    line(f'push{i}', [[hx + 250, hy - 90], [hx + 140, hy + 5]], round(tc3 + .4 + .1 * i, 3), d=.2, lw=10, color='graphite', arrow=True)
+    line(f'push{i}', [[hx + 200, hy - 80], [hx + 125, hy + 5]], round(tc3 + .4 + .1 * i, 3), d=.2, lw=10, color='graphite', arrow=True)
 ev(tc3, 'ink', d=.5, kind='line', v=.6); ev(tc3 + .5, 'arrow', v=.7)
 rig('car', PIV, moves=[], wobs=RIGS['car']['wobs'] + [dict(t=round(tc3 + .55, 3), amp=.25, f=3.2, k=6, len=1.2), dict(t=round(tc3 + 1.0, 3), amp=.2, f=3.2, k=6, len=1.2)])
 el(type='card', id='quote', xy=[1300, 640], w=1460, h=250, rot=-1, z=8, magnetR=20, magnets=[[-680, -95, 'graphite'], [680, -95, 'graphite']],
-   arrive=dict(t=round(snap(T['c3'] + 1.3), 3), kind='drop', d=.3, lift=220, land=.9),
+   arrive=dict(t=round(snap(T['c3'] + 1.3), 3), kind='drop', d=.3, lift=220, land=.9), leave=dict(t=round(T['c8'] - .1, 3), kind='pop', d=.4),
    lines=[dict(text='"could not be induced... to roll"', font='sans', weight=900, size=70, x=60, y=-6, color='graphite'),
           dict(text='1909 PRESS REPORT', font='mono', weight=600, size=44, x=62, y=78, color='grey', track=3)])
 ev(T['c3'] + 1.6, 'land', size='mid', v=.7); ev(T['c3'] + 1.7, 'pin', v=.5)
@@ -228,10 +228,10 @@ HIDE = lambda pre: R(pre + [[T['c9'] + 1.0, pre[-1][1] if pre else 1], [T['c9'] 
 for e in E:
     if e['id'] in ('lead0', 'lead1', 'inset', 'w_cut', 'disc0', 'disc1', 'rot0', 'rot1', 'w_opp'): e['lvl'] = HIDE([[0, 1]])
     if e['id'] in ('iglow0', 'iglow1'): e['lvl'] = HIDE([[tc8, 1], [tc8 + 1.2, .12]])
-ghost = rot(box(CX0, CAB[1], CX1, RY - 90), PIV, -24)
+ghost = rot(box(CX0, CAB[1], CX1, RY - 90), PIV, -17)
 line('ghost', ghost, round(tfall - .2, 3), d=.5, lw=10, color='graphite', dash=[14, 12], out=round(T['c9'] + .3, 3))
-line('fallarc', circ(PIV[0], PIV[1], 620, 20, math.radians(-90), math.radians(-150)), tfall, d=.4, lw=9, color='grey', dash=[16, 12], arrow=True, out=round(T['c9'] + .3, 3))
-tag('tag_fear', 'THE FEAR', [60, 330], snap(tfall + .1), size=80, rot_=-3, mc='graphite', leave=dict(t=round(T['c9'] + .25, 3), kind='pop', d=.4))
+line('fallarc', circ(PIV[0], PIV[1], 700, 22, math.radians(-90), math.radians(-150)), tfall, d=.4, lw=12, color='graphite', dash=[18, 12], arrow=True, out=round(T['c9'] + .3, 3))
+tag('tag_fear', 'THE FEAR', [560, 590], snap(tfall + .1), size=80, rot_=-3, mc='graphite', leave=dict(t=round(T['c9'] + .25, 3), kind='pop', d=.4))
 ev(tc8, 'spindown', v=1.0); ev(tfall - .2, 'ink', d=.6, kind='line', v=.5)
 
 # ================================================================= B: the 1:8 model on its wire rope -> PLUMBLINE's cable
@@ -250,7 +250,7 @@ for id_, pts, lw in (('m_body', box(MCX - 150, RP - 150, MCX + 150, RP - 50), 8)
 el(type='ink', kind='glow', id='m_glow', c=[MCX, RP - 30], r=90, color=OR, alpha=.5, t=round(tc9 + 1.0, 3), d=.4, rig='model')
 ev(tc9, 'ink', d=1.0, kind='line', v=.6)
 write('w_rope', 'steel wire rope', [330, RP + 120], round(tc9 + 1.2, 3), size=60, color='grey', d=.4)
-for i, (cid, txt, xy) in enumerate((('ch1907', '1907', [300, RP + 560]), ('ch18', '1:8 MODEL', [700, RP + 560]), ('ch6ft', '6 FT', [1260, RP + 560]))):
+for i, (cid, txt, xy) in enumerate((('ch1907', '1907', [200, RP + 560]), ('ch18', '1:8 MODEL', [560, RP + 560]), ('ch6ft', '6 FT', [1180, RP + 560]))):
     tag(cid, txt, xy, snap(T['c9'] + 1.0 + i * .35), size=66, rot_=(-1.5, 1, -2)[i], mc=OR, leave=dict(t=round(T['d1'] - .5 + .08 * i, 3), kind='pop', d=.4))
     ev(T['d1'] - .5 + .08 * i, 'pop', v=.6)
 
@@ -293,7 +293,7 @@ ev(T['d2'], 'ink', d=.8, kind='line', v=.6)
 write('w_notow', 'no towers', [1960, RP + 300], snap(T['d2'] + VO['d2'] * .72), size=66, color='graphite', align='center', d=.4)
 # ---- d3: the spec plate
 el(type='card', id='spec', xy=[1960, 4260], w=1380, h=330, rot=-.8, z=8, magnetR=22, magnets=[[-630, -120, OR], [630, -120, 'graphite']],
-   arrive=dict(t=round(snap(T['d3']), 3), kind='drop', d=.3, lift=220, land=.9),
+   arrive=dict(t=round(snap(T['d3']), 3), kind='drop', d=.3, lift=220, land=.9), leave=dict(t=round(T['e1'] - .6, 3), kind='pop', d=.4),
    lines=[dict(text='PLUMBLINE · SPEC', font='mono', weight=600, size=46, x=60, y=-70, color='grey', track=3),
           dict(text='1 CABLE · 2 COUNTER-SPUN GYROS', font='sans', weight=900, size=60, x=60, y=20, color='graphite'),
           dict(text='9,000 RPM', font='sans', weight=900, size=64, x=60, y=110, color=OR)])
@@ -356,7 +356,7 @@ ev(ts2, 'stamp', v=.9)
 # ---- TRIAL 03: 1.2 km, 60 t, 90 km/h at mid-span: the cable runs on into the right third
 Y3 = 6560; X3A, X3B = 260, 3100; MID = (X3A + X3B) / 2
 te5 = snap(T['e5'] - .15)
-write('w_t3', 'TRIAL 03', [260, Y3 - 400], te5, size=78, color='graphite', d=.35)
+write('w_t3', 'TRIAL 03', [980, Y3 - 400], te5, size=78, color='graphite', d=.35)
 line('t3_p0', [[X3A, Y3 - 40], [X3A, Y3 + 230]], round(te5 + .1, 3), d=.25, lw=11)
 line('t3_cab', [[X3A, Y3], [X3B, Y3]], round(te5 + .3, 3), d=1.6, lw=7, ease='linear')
 line('t3_p1', [[X3B, Y3 - 40], [X3B, Y3 + 230]], round(te5 + 1.8, 3), d=.25, lw=11)
@@ -379,7 +379,7 @@ CL_LVL = R([[0, 1], [tf3, 1], [tf4e, .08]])
 carriage('t3', X3A + 330, Y3, 1.2, round(te5 + .4, 3), glow_lvl=CL_LVL, rps=R([[-1, 1.2], [tf3, 1.2], [tf4e, .04]]))
 RIGS['t3']['moves'] = [mv(snap(T['e5'] + .6), 3.0, dx=MID - (X3A + 330), a=2, b=2.4), mv(tf3, tf4e - tf3, dx=X3B + 50 - MID, a=1.6, b=1.6)]
 RIGS['t3']['wobs'] = [dict(t=round(tw3 + .4, 3), amp=1.6, f=1.0, k=1.2, len=4)]
-tag('ch60t', '60 T', [MID - 560, Y3 - 330], snap(T['e5'] + VO['e5'] * .82), size=72, rot_=-2, mc=OR)
+tag('ch60t', '60 T', [MID - 560, Y3 - 250], snap(T['e5'] + VO['e5'] * .82), size=72, rot_=-2, mc=OR)
 for i, y in enumerate((Y3 - 300, Y3 - 220, Y3 - 140)):
     line(f't3_w{i}', [[MID - 760 + 40 * i, y + 60], [MID - 560, y + 48], [MID - 360, y + 66]], round(tw3 + .08 * i, 3), d=.3, lw=8, color='grey', dash=[34, 14], arrow=True)
 tag('chw90', 'WIND 90 KM/H', [MID + 380, Y3 - 330], snap(T['e6'] + .55), size=64, rot_=2, mc='graphite')
@@ -429,6 +429,7 @@ def fit(x0, x1, y0, y1, m=60, at=.42, zmax=1.4, top=230, bot=1480):
     cy_screen = (top + bot) / 2
     y = (y0 + y1) / 2 - (cy_screen - 960) / z
     y = max(y, 960 / z + 15)          # never show the wall above the board
+    y = min(y, BH - 960 / z - 15)     # ... or below it
     return dict(x=(x0 + x1) / 2, y=y, z=round(z, 4))
 def go(t, d, f, a=2, b=2.6, roll=None): return c.to(t, d, x=f['x'], y=f['y'], z=f['z'], roll=roll, a=a, b=b)
 F0 = fit(440, 2160, 600, 1460, m=40, top=560, bot=1500)
@@ -436,12 +437,12 @@ c = Cam(F0['x'], 960 / (F0['z'] * 1.04) + 15, F0['z'] * 1.04)
 c.to(0, 3.0, y=F0['y'], a=1.4, b=2.6)
 c.to(0, 3.0, z=F0['z'], a=1.4, b=2.6)
 go(T['c2'] + .3, 1.6, fit(420, 2180, 880, 1980, m=40, top=250))
-go(T['c3'] - .1, 1.2, fit(420, 2460, 500, 1980, m=40, top=230))
+go(T['c3'] - .1, 1.2, fit(380, 2600, 500, 1980, m=40, top=230))
 go(T['c4'] - .45, 1.3, fit(400, 1950, 1150, 2930, m=40, top=230))
-go(T['c5'] - .05, 1.0, fit(420, 2520, 700, 1640, m=40, top=380))
+go(T['c5'] - .05, 1.0, fit(380, 2600, 700, 1640, m=40, top=380))
 go(T['c6'] - .2, 1.2, fit(40, 2200, 560, 2120, m=30, top=230))
 go(T['c8'] - .1, 1.0, fit(40, 2200, 380, 1700, m=40, top=230))
-go(T['c9'] - .35, 1.6, fit(180, 1500, 3100, 4140, m=50, top=250))
+go(T['c9'] - .35, 1.6, fit(100, 1560, 3100, 4140, m=50, top=250))
 go(T['d1'] - .3, 2.0, fit(1150, 2640, 3150, 4420, m=40, top=430))
 go(T['e1'] - .45, 1.5, fit(200, 1800, 4500, 5300, m=40, top=230))
 go(T['e3'] - .45, 1.4, fit(200, 2100, 5300, 6150, m=30, top=230))
