@@ -4,6 +4,19 @@
 **Target:** 2,500 followers by Jan 16, 2027. Stretch: 10,000 (needs one breakout Reel).
 **Pace line:** wk 2 ≥ 50 · wk 4 ≥ 200 · wk 6 ≥ 500 (decide: stretch still alive?) · wk 9 ≥ 1,200 · wk 13 ≥ 2,500.
 
+## Format v6: brain tests 4x a week (from Fri Dec 18, Jazzy's OK Dec 12)
+Jazzy asked for more brain tests ("whatever makes reach better"). Brain tests are the only shorts that earn comments (3 of 4) and hold best (brain-04 0.778 watch ratio, channel record); facts have 0 shares/saves in 8 of 8.
+| Day | Post |
+|---|---|
+| Sun | What-if film (answer to Sat's test in caption) |
+| Mon | Brain test |
+| Tue | Film cut (Mon answer in caption) |
+| Wed | Brain test |
+| Thu | Fact short, answer story (Wed answer) |
+| Fri | Brain test |
+| Sat | Brain test (Fri answer in caption) |
+Solve-by-looking types only (gear direction, pipe/ball path, count, memory panel); formula/maths puzzles retired. Judged after 8 v6 brain tests: if reach per test falls below the fact median, back to 2/week. fact-10 keeps Mon Dec 14.
+
 ## Style test: 3D motion vs cards (Nov 23 - Dec 6)
 The moving opener (Nov 9) did not cut the skip rate (fact-02 70% vs fact-01 64%), so effects alone are not the fix. Next test: a new 3D motion kit (three.js, code-rendered, no AI video) with fast kinetic captions and a visual change every 1-1.5 s, against the current cards kit on the same topic types (2 fact shorts + 2 brain tests per week each). Judged after 2 weeks; the winner becomes the house style. Spec in config/format.json → tunable.style_test_3d.
 

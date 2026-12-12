@@ -1,7 +1,7 @@
 {
- "version": 5,
- "updated": "2026-12-07",
- "why": "Fact shorts lose the average viewer on beat 1 in 6 of 7 tries (3.4-6.3 s held). The exception is fact-06, whose beat 1 was the result with no year ('Pitch looks solid. It's a liquid.': 9.2 s / 0.42). Viewers left on a dated beat 1 (fact-02/03/04/05) or on a how-it-works beat 1 (fact-07 'Batteries push 40,000 volts into thin wires', 5.3 s; STILLWING lost its viewers on the same kind of line). Hooks with an act + number skipped 41.8-44.4% (fact-03/05); absence/claim hooks with no number 59.7-70.2% (fact-01/02/07). v5 changes only the fact structure.",
+ "version": 6,
+ "updated": "2026-12-12",
+ "why": "Jazzy asked for more brain tests (Dec 12, 'whatever makes reach better'). Brain tests are the only shorts that earn comments (3 of 4; caption-only asks 0/16) and hold best (ratio 0.334, brain-04 0.778 record); fact shorts have 0 shares/saves in 8 of 8. Solve-by-looking puzzles held 2x formula puzzles, so v6 uses only those.",
  "owner_note": "The performance-analyst may change anything in 'tunable' (one change per version, see .claude/agents/performance-analyst.md). Nothing in 'locked' may change without Jazzy.",
  "tunable": {
   "film": {
@@ -105,14 +105,14 @@
    "timezone": "America/Los_Angeles",
    "days": {
     "Sun": "film",
-    "Mon": "fact",
+    "Mon": "brain_test",
     "Tue": "cut",
     "Wed": "brain_test",
     "Thu": "fact (answer story)",
-    "Fri": "fact",
+    "Fri": "brain_test",
     "Sat": "brain_test"
    },
-   "note": "v4 test (Nov 15-28): Wed + Sat engineering brain tests; real-or-fake game paused; Sat film cut dropped. Post the brain-test answer as a pinned comment the next day (or in the next day's caption if pinning isn't possible via Zernio).",
+   "note": "v6 (from Dec 18): brain tests 4x a week (Mon, Wed, Fri, Sat). Each brain test's answer goes in the next day's caption (Mon->Tue cut, Wed->Thu fact, Fri->Sat brain test, Sat->Sun film). Thu stays a fact short (answer story). fact-10 keeps Mon Dec 14.",
    "times": {
     "default": "16:28",
     "game": "16:28",
@@ -160,8 +160,7 @@
   "fact": {
    "name": "Sounds fake. It's real.",
    "slot_days": [
-    "Mon",
-    "Fri"
+    "Thu"
    ],
    "kit": "studio/kits/cards (mode fact)",
    "duration_s": {
@@ -203,7 +202,9 @@
   "brain_test": {
    "name": "Engineering brain test",
    "slot_days": [
+    "Mon",
     "Wed",
+    "Fri",
     "Sat"
    ],
    "kit": "studio/kits/cards (new mode 'brain' to build)",
@@ -215,11 +216,10 @@
     "max": 30
    },
    "types": [
-    "focus: which way does the last gear turn (chain of 5-9 gears)",
+    "focus: which way does the last gear turn (chain of 5-9 gears, belts allowed)",
+    "track: follow the ball/water through pipes, which exit",
     "count: how many bolts/rivets (flash 3-5 s)",
-    "memory: memorise a control panel 3 s, which switch changed",
-    "calc: simple pulley/lever/gear-ratio sum with a timer",
-    "track: follow the ball through pipes, which exit"
+    "memory: memorise a control panel 3 s, which switch changed"
    ],
    "structure": [
     {
@@ -239,8 +239,11 @@
      "note": "'Answer in the pinned comment / tomorrow · FOLLOW for the next test'"
     }
    ],
-   "rules": "Exactly one correct answer, computed in code and stated in FACTS.md (answer + working). No trick wording. Engineering visuals only (gears, pulleys, pipes, panels) so the audience matches the films. Never give the answer in the caption.",
-   "judge": "replays, comments, avg watch ratio and shares vs the real-or-fake games after 4 brain tests (2 weeks)"
+   "rules": "Exactly one correct answer, computed in code and stated in FACTS.md (answer + working). No trick wording. Engineering visuals only (gears, pulleys, pipes, panels) so the audience matches the films. Never give the answer in the caption. v6: solve-by-looking types only; frame 0 = the puzzle itself, big and moving; on-screen comment ask with a letter/number to type.",
+   "judge": "v6: after 8 brain tests under v6 (2 weeks), on reach, comments, watch ratio and follower change vs the v5 brain tests (n=4: reach 188.5, ratio 0.334, comments 0.75) and the fact shorts. If reach per brain test drops below the fact median, go back to 2/week.",
+   "types_retired": [
+    "calc: pulley/lever/gear-ratio sums (formula puzzles held 0.27 vs 0.58 for solve-by-looking; learnings rule 5)"
+   ]
   },
   "style_test_3d": {
    "name": "3D motion + fast captions vs cards",
@@ -301,7 +304,16 @@
    "summary": "fact shorts: hook = act + number, no year; beat 1 = visible result, no year, no mechanism; years/mechanism from beat 2",
    "evidence": "data/performance/learnings.md 2026-12-07 rules 1-2 (fact-01..07, STILLWING); v4 had 22 Reels since Nov 7",
    "judge_after_reels": 7,
-   "judge_on": "fact hold (bar 5.3 s fact median, goal 9 s+ like fact-06) and skip (bar 59.7% fact median, goal <= 45%); first fact made under v5 is fact-09 (fact-08 was built under v4 but already has a no-year result beat 1)"
+   "judge_on": "fact hold (bar 5.3 s fact median, goal 9 s+ like fact-06) and skip (bar 59.7% fact median, goal <= 45%); first fact made under v5 is fact-09 (fact-08 was built under v4 but already has a no-year result beat 1)",
+   "until": "2026-12-18"
+  },
+  {
+   "version": 6,
+   "from": "2026-12-18",
+   "summary": "brain tests 4x/week (Mon, Wed, Fri, Sat; solve-by-looking only); facts only on Thu (answer story); Sun film + Tue cut unchanged",
+   "evidence": "learnings.md 2026-12-12 rules 5-6 + brain/fact tables; Jazzy's OK Dec 12",
+   "judge_after_reels": 8,
+   "note": "the queued anchor switch (board -> exploded-teardown) and motion3d drop move to v7"
   }
  ]
 }

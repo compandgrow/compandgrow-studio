@@ -84,11 +84,11 @@
   {
    "slot_pt": "2026-12-18 16:28",
    "day": "Fri",
-   "kind": "fact",
+   "kind": "brain_test",
    "state": "open",
-   "post_id": "fact-09 or fact-12",
+   "post_id": "brain-07",
    "zernio_post": null,
-   "piece_state": "fact-09 (Indiana Bell rotation) is FIX x2, escalated to Jazzy; use it only if fixed (drop storey count) + PASS. Otherwise TO MAKE fact-12.",
+   "piece_state": "TO MAKE (v6: brain test, solve-by-looking type)",
    "scheduled_for_utc": "2026-12-19T00:28:00Z"
   },
   {
@@ -96,9 +96,9 @@
    "day": "Sat",
    "kind": "brain_test",
    "state": "open",
-   "post_id": "brain-07",
+   "post_id": "brain-08",
    "zernio_post": null,
-   "piece_state": "TO MAKE brain-07; answer in Sun Dec 20 film caption.",
+   "piece_state": "TO MAKE (v6: brain test, solve-by-looking type)",
    "scheduled_for_utc": "2026-12-20T00:28:00Z"
   },
   {
@@ -114,11 +114,11 @@
   {
    "slot_pt": "2026-12-21 16:28",
    "day": "Mon",
-   "kind": "fact",
+   "kind": "brain_test",
    "state": "open",
-   "post_id": "fact-13",
+   "post_id": "brain-09",
    "zernio_post": null,
-   "piece_state": "TO MAKE",
+   "piece_state": "TO MAKE (v6: brain test, solve-by-looking type)",
    "scheduled_for_utc": "2026-12-22T00:28:00Z"
   },
   {
@@ -136,9 +136,9 @@
    "day": "Wed",
    "kind": "brain_test",
    "state": "open",
-   "post_id": "brain-08",
+   "post_id": "brain-10",
    "zernio_post": null,
-   "piece_state": "TO MAKE; answer in Thu Dec 24 caption",
+   "piece_state": "TO MAKE (v6: brain test, solve-by-looking type)",
    "scheduled_for_utc": "2026-12-24T00:28:00Z"
   },
   {
@@ -154,11 +154,11 @@
   {
    "slot_pt": "2026-12-25 16:28",
    "day": "Fri",
-   "kind": "fact",
+   "kind": "brain_test",
    "state": "open",
-   "post_id": "fact-15",
+   "post_id": "brain-11",
    "zernio_post": null,
-   "piece_state": "TO MAKE (Christmas Day)",
+   "piece_state": "TO MAKE (v6: brain test, solve-by-looking type)",
    "scheduled_for_utc": "2026-12-26T00:28:00Z"
   },
   {
@@ -166,9 +166,9 @@
    "day": "Sat",
    "kind": "brain_test",
    "state": "open",
-   "post_id": "brain-09",
+   "post_id": "brain-12",
    "zernio_post": null,
-   "piece_state": "TO MAKE; answer in Sun Dec 27 film #10 caption",
+   "piece_state": "TO MAKE (v6: brain test, solve-by-looking type)",
    "scheduled_for_utc": "2026-12-27T00:28:00Z"
   }
  ],
@@ -199,37 +199,39 @@
   ],
   "facts": [
    {
-    "id": "fact-12",
-    "for_slot": "2026-12-18 16:28",
-    "note": "only if fact-09 is not fixed+PASS"
-   },
-   {
-    "id": "fact-13",
-    "for_slot": "2026-12-21 16:28"
-   },
-   {
     "id": "fact-14",
     "for_slot": "2026-12-24 16:28",
-    "note": "answer story: carries brain-08 answer"
-   },
-   {
-    "id": "fact-15",
-    "for_slot": "2026-12-25 16:28"
+    "note": "answer story: carries brain-10 answer"
    }
   ],
   "brain_tests": [
    {
     "id": "brain-07",
+    "for_slot": "2026-12-18 16:28",
+    "answer_in": "Dec 19 brain-08 caption"
+   },
+   {
+    "id": "brain-08",
     "for_slot": "2026-12-19 16:28",
     "answer_in": "Dec 20 film caption"
    },
    {
-    "id": "brain-08",
+    "id": "brain-09",
+    "for_slot": "2026-12-21 16:28",
+    "answer_in": "Dec 22 film-09 cut caption"
+   },
+   {
+    "id": "brain-10",
     "for_slot": "2026-12-23 16:28",
     "answer_in": "Dec 24 fact-14"
    },
    {
-    "id": "brain-09",
+    "id": "brain-11",
+    "for_slot": "2026-12-25 16:28",
+    "answer_in": "Dec 26 brain-12 caption"
+   },
+   {
+    "id": "brain-12",
     "for_slot": "2026-12-26 16:28",
     "answer_in": "Dec 27 film caption"
    }
@@ -271,5 +273,5 @@
   ]
  },
  "repair": [],
- "notes": "UPLOAD STILL BLOCKED in this session (proxy 403 on Zernio storage host): nothing scheduled from here. Zernio has 0 scheduled posts for @compandgrow; every slot from Dec 12 is empty until a session that can upload runs. Dec 10 and Dec 11 slots were missed (nothing scheduled). Dec 7-9 posts (fact-08, LONGHOUR cut-real, cut-stamp) confirmed published; posts.json updated with published_at + IG URLs. PLUMBLINE fallback if not PASS before Dec 14 00:28Z: leave Sun Dec 13 empty rather than ship unreviewed; put the brain-05 answer in the next post's caption (fact-10, Mon Dec 14) and slide PLUMBLINE to Sun Dec 20 with its cut on Tue Dec 22 (film #9 then moves to Dec 27). Do not move fact-10 to Sunday (would break Mon fact). Ready pieces sit unscheduled since 2026-12-07 PASS. format.json cutdowns.hook_order_by_day still lists Sat=stamp although Sat is brain_test under v5 (stamp cuts have no slot). No failed posts, no repairs."
+ "notes": "UPLOAD STILL BLOCKED in this session (proxy 403 on Zernio storage host): nothing scheduled from here. Zernio has 0 scheduled posts for @compandgrow; every slot from Dec 12 is empty until a session that can upload runs. Dec 10 and Dec 11 slots were missed (nothing scheduled). Dec 7-9 posts (fact-08, LONGHOUR cut-real, cut-stamp) confirmed published; posts.json updated with published_at + IG URLs. PLUMBLINE fallback if not PASS before Dec 14 00:28Z: leave Sun Dec 13 empty rather than ship unreviewed; put the brain-05 answer in the next post's caption (fact-10, Mon Dec 14) and slide PLUMBLINE to Sun Dec 20 with its cut on Tue Dec 22 (film #9 then moves to Dec 27). Do not move fact-10 to Sunday (would break Mon fact). Ready pieces sit unscheduled since 2026-12-07 PASS. format.json cutdowns.hook_order_by_day still lists Sat=stamp although Sat is brain_test under v5 (stamp cuts have no slot). No failed posts, no repairs. | Dec 12 (Jazzy OK): format v6 from Dec 18, brain tests Mon/Wed/Fri/Sat; fact-12/13/15 dropped from the queue; fact-09 stays escalated (no Fri slot now)."
 }
