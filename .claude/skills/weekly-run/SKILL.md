@@ -19,6 +19,9 @@ Arguments: none (full run), `review` (steps 0–1 only: performance + slots, no 
 Account: Instagram @compandgrow, Zernio `6ad2b0ba41b89dd24d24a501`. **Never** @thescoutbrief (`6ad5bc58ea5889c95a4c443b`).
 
 ## 0. Preflight (no setup needed)
+- **Upload probe first (light mode, Jazzy's OK Dec 13):** `media_get_media_presigned_url` for the smallest `ready_not_scheduled` file in `data/posts.json`, then `python3 studio/tools/zernio_upload.py '<uploadUrl>' <file>`.
+  - **Upload works** → full run as below; the publisher schedules the backlog first (oldest open slot first, keep the answer-caption chain).
+  - **403 / blocked** → **light mode**: run only `performance-analyst` and `slot-planner`, add one dated line to Open work in CONTENT_PLAN.md, commit, push, and send the report (first line: upload blocked + how many PASS Reels are waiting). **No topic-scout, research, script, render, cuts or review** — the backlog can't post anyway. Exception: if fewer than 4 PASS Reels are waiting, make up to 2 cards-kit brain tests (cheap, ~2 min render each) so the backlog stays a few days ahead.
 - Read `plan/CONTENT_PLAN.md`, `config/format.json`, `config/account.json`.
 - Run **`performance-analyst`** first, always, even if nothing will be produced.
 - Run **`slot-planner`**. If `data/queue.json` has nothing to make and nothing to repair → commit records, report, stop.
