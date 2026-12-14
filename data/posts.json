@@ -818,7 +818,7 @@
    "kind": "brain_test",
    "style": "cards",
    "label": "pipe maze (answer C)",
-   "slot_pt": "2026-12-12 16:28",
+   "slot_pt": "2026-12-19 16:28",
    "scheduled_for": null,
    "zernio_post": null,
    "media": "media/2026-w50/brain-05.mp4",
@@ -826,8 +826,9 @@
    "caption": "studio/films/brain-05/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. Answer line: studio/films/brain-05/captions/answer-line.txt -> caption of the post the day after brain-05 actually posts (removed from PLUMBLINE caption).",
-   "format_version": 5
+   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. Answer line: studio/films/brain-05/captions/answer-line.txt -> caption of the post the day after brain-05 actually posts (removed from PLUMBLINE caption). | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-19 16:28 PT (2026-12-20T00:28Z): moved to Sat Dec 19 (v6 brain slot); answer-line.txt (\"Yesterday's pipe test: C...\") goes in the Sun Dec 20 PLUMBLINE caption. brain-05 caption must also carry brain-07 (Fri Dec 18) answer if brain-07 posts.",
+   "format_version": 5,
+   "planned_utc": "2026-12-20T00:28:00Z"
   },
   {
    "id": "gyro-monorail-full",
@@ -835,7 +836,7 @@
    "kind": "film",
    "style": "board",
    "label": "PLUMBLINE full film (board, 95.3 s)",
-   "slot_pt": "2026-12-13 16:28",
+   "slot_pt": "2026-12-20 16:28",
    "scheduled_for": null,
    "zernio_post": null,
    "media": "media/2026-w50/gyro-monorail-full.mp4",
@@ -843,8 +844,9 @@
    "caption": "studio/films/gyro-monorail/captions/gyro-monorail-full.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage.",
-   "format_version": 5
+   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-20 16:28 PT (2026-12-21T00:28Z): moved to Sun Dec 20; caption must re-add brain-05 answer line.",
+   "format_version": 5,
+   "planned_utc": "2026-12-21T00:28:00Z"
   },
   {
    "id": "fact-10",
@@ -852,7 +854,7 @@
    "kind": "fact",
    "style": "cards",
    "label": "FACT #10 Chicago raising (v5)",
-   "slot_pt": "2026-12-14 16:28",
+   "slot_pt": "2026-12-15 16:28",
    "scheduled_for": null,
    "zernio_post": null,
    "media": "media/2026-w50/fact-10.mp4",
@@ -860,8 +862,9 @@
    "caption": "studio/films/fact-10/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage.",
-   "format_version": 5
+   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-15 16:28 PT (2026-12-16T00:28Z): Mon Dec 14 slot cannot be scheduled this run (upload blocked); moved to Tue Dec 15 (v5 cut slot; PLUMBLINE cut cannot precede its film).",
+   "format_version": 5,
+   "planned_utc": "2026-12-16T00:28:00Z"
   },
   {
    "id": "gyro-monorail-cut-real",
@@ -869,7 +872,7 @@
    "kind": "cut",
    "style": "board",
    "label": "PLUMBLINE cut: this was real",
-   "slot_pt": "2026-12-15 16:28",
+   "slot_pt": "2026-12-22 16:28",
    "scheduled_for": null,
    "zernio_post": null,
    "media": "media/2026-w51/gyro-monorail-cut-real.mp4",
@@ -877,8 +880,9 @@
    "caption": "studio/films/gyro-monorail/captions/gyro-monorail-cut-real.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage.",
-   "format_version": 5
+   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-22 16:28 PT (2026-12-23T00:28Z): moved to Tue Dec 22 (v6 cut slot, after the film); caption carries the Mon Dec 21 brain-08 answer if brain-08 posts.",
+   "format_version": 5,
+   "planned_utc": "2026-12-23T00:28:00Z"
   },
   {
    "id": "brain-06",
@@ -894,8 +898,9 @@
    "caption": "studio/films/brain-06/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. Answer already in fact-11 caption; keep brain-06 the day before fact-11.",
-   "format_version": 5
+   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. Answer already in fact-11 caption; keep brain-06 the day before fact-11. | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-16 16:28 PT (2026-12-17T00:28Z): keeps Wed Dec 16, day before fact-11 (which carries its answer).",
+   "format_version": 5,
+   "planned_utc": "2026-12-17T00:28:00Z"
   },
   {
    "id": "fact-11",
@@ -911,8 +916,9 @@
    "caption": "studio/films/fact-11/captions/main.txt",
    "cdn_ref": null,
    "status": "ready_not_scheduled",
-   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage.",
-   "format_version": 5
+   "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-17 16:28 PT (2026-12-18T00:28Z): keeps Thu Dec 17; caption carries brain-06 answer.",
+   "format_version": 5,
+   "planned_utc": "2026-12-18T00:28:00Z"
   }
  ]
 }
