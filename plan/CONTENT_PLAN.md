@@ -20,6 +20,9 @@ Solve-by-looking types only (gear direction, pipe/ball path, count, memory panel
 ## Style test: 3D motion vs cards (Nov 23 - Dec 6)
 The moving opener (Nov 9) did not cut the skip rate (fact-02 70% vs fact-01 64%), so effects alone are not the fix. Next test: a new 3D motion kit (three.js, code-rendered, no AI video) with fast kinetic captions and a visual change every 1-1.5 s, against the current cards kit on the same topic types (2 fact shorts + 2 brain tests per week each). Judged after 2 weeks; the winner becomes the house style. Spec in config/format.json → tunable.style_test_3d.
 
+## Publisher moved to the manual session (Dec 20)
+Adding the exact upload host (Dec 3) did not help: every scheduled weekly run (Dec 7, 12, 14) still got 403 from Zernio's upload host, so nothing posted Dec 10-20. The manual session can upload. Dec 20: the 6 PASS pieces were scheduled Dec 20-25, and a twice-weekly "publisher" task (Mon + Thu 13:17 PT) now fires into the manual session to upload and schedule whatever the weekly run left as ready_not_scheduled. The weekly run keeps producing; the publisher posts.
+
 ## Upload block, round 2 (Nov 23 - Dec 3)
 The Nov 23 and Nov 30 runs made 8 Reels (brain-03/04, fact-07/08, LONGHOUR film + 2 cuts) but the scheduled sessions' proxy refused Zernio's upload host (403 "no rule allows this host") even though the Default environment allows *.r2.cloudflarestorage.com; manual sessions could upload. Nothing posted Nov 27 - Dec 3. Dec 3: all 7 PASS pieces uploaded from a manual session and scheduled Dec 3-9; the exact host late-media.613d73a46130ed0083c059a837d6511b.r2.cloudflarestorage.com was added to the environment's allow-list. A follow-up check runs after the Dec 7 run.
 
