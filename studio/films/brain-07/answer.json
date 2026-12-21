@@ -1,0 +1,52 @@
+{
+ "answer": "NO",
+ "option": "B",
+ "working": "The middle 5 gears mesh in a closed ring (G5 -> G4 -> G3 -> G7 -> G6 -> G5). Going round the ring each mesh flips the direction, and 5 flips (odd) would make the first gear turn both ways at once, so the whole train jams: nothing turns, the yellow gear included.",
+ "locked": true,
+ "odd_loop": [
+  "G5",
+  "G4",
+  "G3",
+  "G7",
+  "G6"
+ ],
+ "clash_mesh": [
+  "G5",
+  "G6"
+ ],
+ "kit_solve": "odd loop: the train would lock",
+ "meshes": [
+  [
+   "G1",
+   "G2"
+  ],
+  [
+   "G2",
+   "G3"
+  ],
+  [
+   "G3",
+   "G4"
+  ],
+  [
+   "G3",
+   "G7"
+  ],
+  [
+   "G4",
+   "G5"
+  ],
+  [
+   "G5",
+   "G6"
+  ],
+  [
+   "G5",
+   "G8"
+  ],
+  [
+   "G6",
+   "G7"
+  ]
+ ]
+}

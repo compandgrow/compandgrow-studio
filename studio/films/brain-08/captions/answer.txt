@@ -1,0 +1,2 @@
+Answer: 7.
+Every gear an odd number of meshes from the yellow one turns anticlockwise: the 3 touching it, plus 4 more three meshes out (the other 3 turn clockwise).

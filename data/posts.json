@@ -843,10 +843,12 @@
    "media_url": "https://media.zernio.com/media/1797747634486_428f83bba36ef116_gyro-monorail-full.mp4",
    "caption": "studio/films/gyro-monorail/captions/gyro-monorail-full.txt",
    "cdn_ref": null,
-   "status": "scheduled",
+   "status": "published",
    "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-20 16:28 PT (2026-12-21T00:28Z): moved to Sun Dec 20; caption must re-add brain-05 answer line. | Dec 20: uploaded + scheduled from the manual session.",
    "format_version": 5,
-   "planned_utc": "2026-12-21T00:28:00Z"
+   "planned_utc": "2026-12-21T00:28:00Z",
+   "posted": "2026-12-21T00:29:13Z",
+   "permalink": "https://www.instagram.com/reel/DhMMQg4xvBk/"
   },
   {
    "id": "fact-10",
@@ -919,6 +921,42 @@
    "note": "reviewer PASS; media archived; NOT scheduled 2026-12-12: Zernio storage PUT refused by this scheduled session's proxy (403 late-media.*.r2.cloudflarestorage.com), 5th week. Upload + schedule from a session that can reach Zernio storage. | 2026-12-14 slot-planner: still ready_not_scheduled (upload 403 at 16:53Z, Zernio has 0 scheduled). Re-slotted to 2026-12-17 16:28 PT (2026-12-18T00:28Z): keeps Thu Dec 17; caption carries brain-06 answer. | Dec 20: uploaded + scheduled from the manual session.",
    "format_version": 5,
    "planned_utc": "2026-12-18T00:28:00Z"
+  },
+  {
+   "id": "brain-07",
+   "film": "brain-07",
+   "kind": "brain_test",
+   "style": "cards",
+   "label": "BRAIN TEST #7 \"Will it turn?\" odd 5-gear ring (answer B, NO it jams)",
+   "slot_pt": "2026-12-26 16:28",
+   "scheduled_for": null,
+   "zernio_post": null,
+   "media": "media/2026-w52/brain-07.mp4",
+   "media_url": null,
+   "caption": "Will the red gear turn? ⚙️\n\nEight gears, one push. Someone pushes the yellow gear clockwise. You get 10 seconds, no pausing.\n\nComment A or B. Answer in the next post. Send this to an engineer you know.\n\nFollow @compandgrow for the next engineering brain test.\n\n#whatif #engineering #brainteaser #gears #puzzle #mechanicalengineering #braintest #physics",
+   "cdn_ref": null,
+   "status": "ready_not_scheduled",
+   "note": "reviewer PASS 2026-12-21 (round 2: 48 kHz audio, end card 'ANSWER IN NEXT POST'). Not uploaded: Zernio storage PUT 403 from the scheduled session; left for the manual publisher (Mon/Thu 13:17 PT). Answer is in brain-08's caption; drop it there if something posts Sun Dec 27.",
+   "format_version": 6,
+   "planned_utc": "2026-12-27T00:28:00Z"
+  },
+  {
+   "id": "brain-08",
+   "film": "brain-08",
+   "kind": "brain_test",
+   "style": "cards",
+   "label": "BRAIN TEST #8 count the anticlockwise gears (answer 7; caption carries brain-07 answer)",
+   "slot_pt": "2026-12-28 16:28",
+   "scheduled_for": null,
+   "zernio_post": null,
+   "media": "media/2026-w52/brain-08.mp4",
+   "media_url": null,
+   "caption": "How many gears turn anticlockwise? ⚙️\n\nEleven gears, one driver. The yellow gear turns clockwise. You get 12 seconds, no pausing.\n\nComment a number. Answer in the next post. Send this to an engineer you know.\n\nSaturday's answer: B, NO, it jams. Five gears mesh in a closed ring, and an odd ring can't alternate directions, so the whole train locks and nothing turns.\n\nFollow @compandgrow for the next engineering brain test.\n\n#whatif #engineering #brainteaser #gears #puzzle #mechanicalengineering #braintest #physics",
+   "cdn_ref": null,
+   "status": "ready_not_scheduled",
+   "note": "reviewer PASS 2026-12-21 (round 2: 48 kHz audio, end card 'ANSWER IN NEXT POST'). Not uploaded: Zernio storage PUT 403 from the scheduled session; left for the manual publisher (Mon/Thu 13:17 PT). brain-08's own answer (captions/answer-line.txt) goes in the next post after Mon Dec 28 (Tue Dec 29 empty).",
+   "format_version": 6,
+   "planned_utc": "2026-12-29T00:28:00Z"
   }
  ]
 }

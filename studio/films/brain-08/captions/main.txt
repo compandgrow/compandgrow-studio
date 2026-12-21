@@ -1,0 +1,11 @@
+How many gears turn anticlockwise? ⚙️
+
+Eleven gears, one driver. The yellow gear turns clockwise. You get 12 seconds, no pausing.
+
+Comment a number. Answer in the next post. Send this to an engineer you know.
+
+Saturday's answer: B, NO, it jams. Five gears mesh in a closed ring, and an odd ring can't alternate directions, so the whole train locks and nothing turns.
+
+Follow @compandgrow for the next engineering brain test.
+
+#whatif #engineering #brainteaser #gears #puzzle #mechanicalengineering #braintest #physics

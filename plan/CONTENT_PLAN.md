@@ -147,16 +147,20 @@ Media URLs: everything scheduled before Oct 26 was pinned to commits (7ccc99c, 5
 | Tue Dec 8 | LONGHOUR cut: this was real | 6b110fdc1c3ee856b4fca245 | media/2026-w49/time-chamber-cut-real.mp4 | published Dec 9 00:29Z (147 views) |
 | Wed Dec 9 | LONGHOUR cut: stamp (in brain slot) | 6b110fe01c3ee856b4fca257 | media/2026-w49/time-chamber-cut-stamp.mp4 | published Dec 10 00:29Z (112 views, 41% skip) |
 | Thu Dec 10 / Fri Dec 11 | — | — | — | MISSED (nothing scheduled: upload blocked Dec 7) |
-| Sat Dec 12 | BRAIN TEST #5 pipe maze (answer C) | — | media/2026-w50/brain-05.mp4 | READY (PASS); not scheduled Dec 12: upload blocked |
-| Sun Dec 13 | PLUMBLINE full film (board, 95.3 s) | — | media/2026-w50/gyro-monorail-full.mp4 | READY (PASS); not scheduled: upload blocked |
-| Mon Dec 14 | FACT #10 Chicago raising | — | media/2026-w50/fact-10.mp4 | READY (PASS); not scheduled: upload blocked |
-| Tue Dec 15 | PLUMBLINE cut: this was real | — | media/2026-w51/gyro-monorail-cut-real.mp4 | READY (PASS); not scheduled: upload blocked |
-| Wed Dec 16 | BRAIN TEST #6 gears + crossed belt (answer ANTICLOCKWISE) | — | media/2026-w50/brain-06.mp4 | READY (PASS); not scheduled: upload blocked |
-| Thu Dec 17 | FACT #11 Mulberry harbours (+ brain-06 answer) | — | media/2026-w50/fact-11.mp4 | READY (PASS); not scheduled: upload blocked |
+| Sat Dec 12 – Sat Dec 19 | — | — | — | MISSED (upload blocked; backlog re-slotted below) |
+| Sun Dec 20 | PLUMBLINE full film (board, 95.3 s) | 6b27741f00551a39edcbca20 | media/2026-w50/gyro-monorail-full.mp4 | published Dec 21 00:29Z · https://www.instagram.com/reel/DhMMQg4xvBk/ (165 views at 16 h, 40.5% skip) |
+| Mon Dec 21 | BRAIN TEST #6 gears + crossed belt (answer ANTICLOCKWISE) | 6b27742600551a39edcbca37 | media/2026-w50/brain-06.mp4 | scheduled · Zernio storage |
+| Tue Dec 22 | FACT #11 Mulberry harbours (+ brain-06 answer) | 6b277428f213b3560eea1608 | media/2026-w50/fact-11.mp4 | scheduled · Zernio storage |
+| Wed Dec 23 | BRAIN TEST #5 pipe maze (answer C) | 6b27742bf213b3560eea160f | media/2026-w50/brain-05.mp4 | scheduled · Zernio storage |
+| Thu Dec 24 | FACT #10 Chicago raising (+ brain-05 answer) | 6b27742dc3d27faf33ba0b26 | media/2026-w50/fact-10.mp4 | scheduled · Zernio storage |
+| Fri Dec 25 | PLUMBLINE cut: this was real | 6b27742f00551a39edcbca5e | media/2026-w51/gyro-monorail-cut-real.mp4 | scheduled · Zernio storage |
+| Sat Dec 26 | BRAIN TEST #7 "Will it turn?" odd 5-gear ring (answer B, NO it jams) | — | media/2026-w52/brain-07.mp4 | READY (PASS Dec 21); for the manual publisher (upload 403 from scheduled run) |
+| Mon Dec 28 | BRAIN TEST #8 count anticlockwise gears (answer 7; + brain-07 answer) | — | media/2026-w52/brain-08.mp4 | READY (PASS Dec 21); for the manual publisher |
 
 **Not ours:** 5 Reels went out on @compandgrow Oct 24–25 that this studio did not make or schedule (Tesla/J.P. Morgan "wrong timeline", Google Street View Wi-Fi, "Digital Twin" mind control, Soviet "Dead Hand", Ekranoplan). Off-format and conspiracy-flavoured; the "Digital Twin" one mentions voting. Raised with Jazzy Oct 26. Their numbers (15–46 s, 29–191 views) are kept out of style/hook comparisons.
 
 ## Open work
+- **Dec 21 weekly run (light mode):** upload probe 16:53Z, PUT still 403 from the scheduled session; account healthy (token to Jan 19). Followers 21 (+0 in 7 days) vs ~1,334 pace. Zernio: PLUMBLINE published Dec 21 00:29Z; 5 scheduled Dec 21-25; 0 failed. Made brain-07 (Sat Dec 26) and brain-08 (Mon Dec 28), reviewer PASS round 2 (end card now "ANSWER IN NEXT POST"), left ready_not_scheduled for the manual publisher. Still open: Sun Dec 27, Tue 29, Wed 30, Thu 31, Fri Jan 1, Sat 2, Sun 3, Mon 4. No film for Dec 27 / Jan 3: topic queue stuck (#8 needs Jazzy, #9 near never-list, #10 hard to show). Unused PLUMBLINE stamp cut could fill Tue Dec 29 (and carry brain-08's answer). Cards kit loudness step can output 96 kHz AAC: add -ar 48000. fact-10 local captions/main.txt lacks the brain-05 answer that Zernio has.
 - **Dec 14 weekly run (light mode):** upload probe 16:53Z, PUT still 403 (proxy: host not allowed); account healthy (token to Jan 19). 0 posts in Zernio Dec 15-28; nothing posted since Dec 10 00:29Z. Followers 21 (+1 in 7 days) vs ~1,067 pace. Backlog re-slotted (queue.json): fact-10 Tue 15, brain-06 Wed 16, fact-11 Thu 17, brain-05 Sat 19, PLUMBLINE full Sun 20 (add brain-05 answer to caption), PLUMBLINE cut-real Tue 22. No production (6 PASS waiting).
 - **Light mode (Dec 13, Jazzy's OK):** a run hit the account usage limit. While the Zernio upload is blocked, weekly runs only probe the upload, run performance-analyst + slot-planner and report; no new production unless fewer than 4 PASS Reels are waiting (see weekly-run SKILL.md, Preflight). Full runs resume automatically once the probe upload succeeds. Dec 13 00:28Z: brain-05 slot passed empty; upload re-tested 00:27Z, still 403.
 - **Re-check Dec 12 07:35Z (second firing of the weekly task):** presigned URL issued again, PUT still refused by the proxy (403, same host). Account healthy (token valid to Jan 19), 0 posts scheduled in Zernio. Nothing scheduled; performance review not repeated (done 06:06Z). brain-05 (Sat Dec 12, 00:28Z Dec 13) will miss unless someone uploads from a live session today.

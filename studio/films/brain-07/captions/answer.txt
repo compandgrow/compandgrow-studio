@@ -1,0 +1,2 @@
+Answer: B, NO, it jams.
+Five of the gears mesh in a closed ring, and neighbours in a ring must turn opposite ways: with an odd number (5) the last gear would have to turn both ways at once, so the whole train locks and nothing turns, the yellow gear included.

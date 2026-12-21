@@ -1,0 +1,61 @@
+{
+ "answer": 7,
+ "anticlockwise": [
+  "G2",
+  "G4",
+  "G5",
+  "G6",
+  "G7",
+  "G10",
+  "G11"
+ ],
+ "clockwise": [
+  "G1",
+  "G3",
+  "G8",
+  "G9"
+ ],
+ "working": "Gears touching the yellow one turn anticlockwise, the gears touching those turn clockwise, and so on: every gear an odd number of meshes from yellow turns anticlockwise. That is 3 next to yellow + 4 further out = 7.",
+ "meshes": [
+  [
+   "G1",
+   "G2"
+  ],
+  [
+   "G1",
+   "G4"
+  ],
+  [
+   "G1",
+   "G5"
+  ],
+  [
+   "G2",
+   "G3"
+  ],
+  [
+   "G2",
+   "G9"
+  ],
+  [
+   "G3",
+   "G6"
+  ],
+  [
+   "G3",
+   "G7"
+  ],
+  [
+   "G4",
+   "G8"
+  ],
+  [
+   "G9",
+   "G10"
+  ],
+  [
+   "G9",
+   "G11"
+  ]
+ ]
+}

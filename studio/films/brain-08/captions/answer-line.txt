@@ -1,0 +1,1 @@
+Monday's brain test: 7 turn anticlockwise. The 3 gears touching the yellow one, plus 4 more three meshes out; every gear an odd number of meshes away goes anticlockwise.
