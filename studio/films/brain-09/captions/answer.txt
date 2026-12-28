@@ -1,0 +1,2 @@
+Answer: exit A.
+The pipe from the tap runs down, then left across the top, down, right, down, then left all the way to A. It goes straight through all 4 crossings and never turns at one. C, right under the tap, is fed by the middle capped pipe.

@@ -48,5 +48,40 @@
     "file": "media/2026-w50/gyro-monorail-full.mp4",
     "duration_s": 95.3,
     "loudness": "-14.0 LUFS, true peak -2.9 dBTP"
+  },
+  {
+    "post_id": "gyro-monorail-cut-stamp",
+    "hook_type": "stamp",
+    "slot_pt": "2026-12-29 16:28",
+    "lines": [
+      "e5",
+      "e6",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+    ],
+    "segments": [
+      "64.75:88.40"
+    ],
+    "segments_note": "Re-cut 2026-12-28 (review round 1) by cut_stamp.py from media/2026-w50/gyro-monorail-full.mp4, one film segment: e5 onset (speech at 64.80; 64.75 keeps the T under the 0.06 s fade-in) to 0.4 s after the last word of f5, before the final pull-back (~88.5) and g1 (88.8). Cut-only overlays: frame 0 subtitle strip patched from film frame 1555 (64.79, between subtitles) so the faded trial-2 subtitle is gone; hook plate 0-3 s top-middle (y 250-590, dark box, orange rule, Archivo Black); comment ask 3-8 s in the same slot (y 250-600, opaque paper box) over trials 01-02, which are already HELD. Then the 2.2 s end card, fully opaque (cutdown.py --card-alpha 1.0) at card-y 1240: it covers the PLATFORM label and sits clear of the platform box and the subtitle strip.",
+    "duration_s": 25.9,
+    "first_line": "Trial three. One point two kilometres. Sixty tons.",
+    "file": "media/2026-w53/gyro-monorail-cut-stamp.mp4",
+    "caption": "studio/films/gyro-monorail/captions/cut-stamp.txt",
+    "caption_note": "Line 1 is the hook (9 words). The brain-08 answer line (Mon Dec 28 gear test, answer 7) is in the body, just above the follow line.",
+    "end_card": [
+      "FULL BRIEFING",
+      "on @compandgrow · FOLLOW"
+    ],
+    "loudness": "-13.8 LUFS, true peak -2.9 dBTP",
+    "hook_plate": [
+      "PLUMBLINE · what-if",
+      "TRIAL 03 · 60 TONS",
+      "ON ONE CABLE, 1.2 KM"
+    ],
+    "on_screen_ask": "POWER CUT AT MID-SPAN. / HOW MANY OF THE 41 MINUTES / WOULD YOU STAY ON? / COMMENT A NUMBER (3-8 s)",
+    "size_mb": 5.1
   }
 ]

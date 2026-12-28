@@ -1,0 +1,32 @@
+{
+ "answer": "anticlockwise",
+ "option": "B",
+ "working": "Meshing gears turn opposite ways. The drive reaches red along G1 (yellow) -> G3 -> G4 -> G5 (red): three meshes, so the direction flips three times: clockwise, anticlockwise, clockwise, anticlockwise. The gear on top is a dead-end branch off the yellow gear and does not change anything downstream.",
+ "path": "G1 (yellow) -> G3 -> G4 -> G5 (red)",
+ "mesh_distance": 3,
+ "meshes": [
+  [
+   "G1",
+   "G2"
+  ],
+  [
+   "G1",
+   "G3"
+  ],
+  [
+   "G3",
+   "G4"
+  ],
+  [
+   "G4",
+   "G5"
+  ]
+ ],
+ "directions": {
+  "G1": "clockwise",
+  "G2": "anticlockwise",
+  "G3": "anticlockwise",
+  "G4": "clockwise",
+  "G5": "anticlockwise"
+ }
+}

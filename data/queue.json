@@ -1,108 +1,38 @@
 {
- "generated_at": "2026-12-21T09:05:00-08:00",
- "window": "2026-12-21 16:28 .. 2027-01-04 16:28 PT, one post/day 16:28 PT (00:28 UTC next day). Format v6: Sun film, Mon brain, Tue cut, Wed brain, Thu fact (answer story), Fri brain, Sat brain; each brain answer goes in the next day's caption.",
- "mode": "light: Zernio upload blocked (403) from the scheduled session; anything left ready_not_scheduled is uploaded + scheduled by the manual publisher session (Mon + Thu 13:17 PT).",
- "zernio_check": "2026-12-21 ~17:00Z: posts_list account 6ad2b0ba41b89dd24d24a501 status=scheduled -> 5 (all match data/posts.json zernio_post ids and times), published since Dec 7 -> 5 (latest gyro-monorail-full 6b27741f00551a39edcbca20, slot 2026-12-21T00:28Z), posts_list_failed -> 0. Account health per caller: OK, token to 2027-01-19.",
+ "generated_at": "2026-12-28T09:05:00-08:00",
+ "window": "2026-12-28 16:28 .. 2027-01-11 16:28 PT, one post/day 16:28 PT (00:28Z next day). Format v6: Sun film, Mon brain, Tue cut, Wed brain, Thu fact (answer story), Fri brain, Sat brain; each brain answer goes in the next day's caption.",
+ "mode": "light: Zernio storage upload 403 from the scheduled session (probe 16:53Z). Manual publisher session (Mon + Thu 13:17 PT; next 2026-12-28 21:17Z) uploads + schedules ready_not_scheduled pieces with reviewer PASS.",
+ "zernio_check": "2026-12-28 ~17:05Z, account 6ad2b0ba41b89dd24d24a501: posts_list since Dec 14 -> 8 posts, all in data/posts.json (none not_ours); status=scheduled -> 1 (brain-08 6b2cb9c46948ce56d686899a, 2026-12-29T00:28Z); drafts 0; posts_list_failed 0. fact-10, gyro-monorail-cut-real, brain-07 confirmed published (posts.json updated). accounts_get_account_health not available to this agent (no call_tool); account health not re-checked here.",
  "slots": [
-  {
-   "slot_pt": "2026-12-21 16:28",
-   "day": "Mon",
-   "kind": "brain_test",
-   "state": "filled",
-   "post_id": "brain-06",
-   "zernio_post": "6b27742600551a39edcbca37",
-   "scheduled_for_utc": "2026-12-22T00:28:00Z",
-   "piece_state": "gear chain, answer ANTICLOCKWISE (B) -> in fact-11 caption (verified)."
-  },
-  {
-   "slot_pt": "2026-12-22 16:28",
-   "day": "Tue",
-   "kind": "cut",
-   "state": "filled",
-   "post_id": "fact-11",
-   "zernio_post": "6b277428f213b3560eea1608",
-   "scheduled_for_utc": "2026-12-23T00:28:00Z",
-   "piece_state": "off-kind fill (fact short in cut slot): Mulberry harbours; carries brain-06 answer."
-  },
-  {
-   "slot_pt": "2026-12-23 16:28",
-   "day": "Wed",
-   "kind": "brain_test",
-   "state": "filled",
-   "post_id": "brain-05",
-   "zernio_post": "6b27742bf213b3560eea160f",
-   "scheduled_for_utc": "2026-12-24T00:28:00Z",
-   "piece_state": "pipe maze, answer C -> fact-10 caption (Zernio caption contains the 'Yesterday' pipe line; local studio/films/fact-10/captions/main.txt does not, sync it)."
-  },
-  {
-   "slot_pt": "2026-12-24 16:28",
-   "day": "Thu",
-   "kind": "fact",
-   "state": "filled",
-   "post_id": "fact-10",
-   "zernio_post": "6b27742dc3d27faf33ba0b26",
-   "scheduled_for_utc": "2026-12-25T00:28:00Z",
-   "piece_state": "Chicago raising; carries brain-05 answer."
-  },
-  {
-   "slot_pt": "2026-12-25 16:28",
-   "day": "Fri",
-   "kind": "brain_test",
-   "state": "filled",
-   "post_id": "gyro-monorail-cut-real",
-   "zernio_post": "6b27742f00551a39edcbca5e",
-   "scheduled_for_utc": "2026-12-26T00:28:00Z",
-   "piece_state": "off-kind fill (PLUMBLINE this_was_real cut in brain slot). No brain the day before, so no answer owed."
-  },
-  {
-   "slot_pt": "2026-12-26 16:28",
-   "day": "Sat",
-   "kind": "brain_test",
-   "state": "open",
-   "post_id": "brain-07",
-   "zernio_post": null,
-   "scheduled_for_utc": "2026-12-27T00:28:00Z",
-   "piece_state": "TO MAKE THIS RUN (brain test #1). Answer -> Sun Dec 27 film caption; no film exists yet, so if Sun stays empty the answer goes in the next post that actually goes out (Mon Dec 28 brain-08 caption)."
-  },
-  {
-   "slot_pt": "2026-12-27 16:28",
-   "day": "Sun",
-   "kind": "film",
-   "state": "open",
-   "post_id": null,
-   "zernio_post": null,
-   "scheduled_for_utc": "2026-12-28T00:28:00Z",
-   "piece_state": "No film. Topic queue blocked: #8 weather array needs Jazzy, #9 Bermuda vortex near never-list, #10 helmet hard to show. Not made in light mode. Would carry brain-07 answer."
-  },
   {
    "slot_pt": "2026-12-28 16:28",
    "day": "Mon",
    "kind": "brain_test",
-   "state": "open",
+   "state": "filled",
    "post_id": "brain-08",
-   "zernio_post": null,
+   "zernio_post": "6b2cb9c46948ce56d686899a",
    "scheduled_for_utc": "2026-12-29T00:28:00Z",
-   "piece_state": "TO MAKE THIS RUN (brain test #2). Answer -> Tue Dec 29 cut caption; no film to cut, so the answer goes in the next post that actually goes out (or publisher adds it as a caption edit/pinned comment if nothing posts by Thu). If Sun Dec 27 is empty, this caption also carries brain-07's answer. Publisher Mon Dec 28 13:17 PT session can still schedule it same day; Thu Dec 24 session preferred."
+   "piece_state": "Scheduled in Zernio (verified 17:05Z). Gear chain, answer 7 anticlockwise (studio/films/brain-08/captions/answer-line.txt) -> owed in the next post. Caption reportedly carries brain-07 answer (Sun Dec 27 had no post)."
   },
   {
    "slot_pt": "2026-12-29 16:28",
    "day": "Tue",
    "kind": "cut",
    "state": "open",
-   "post_id": null,
+   "post_id": "gyro-monorail-cut-stamp",
    "zernio_post": null,
    "scheduled_for_utc": "2026-12-30T00:28:00Z",
-   "piece_state": "No new film to cut. Remaining PLUMBLINE hook (stamp) could fill it if cut; would carry brain-08 answer."
+   "piece_state": "MAKE (existing asset): PLUMBLINE spare stamp cut per studio/films/gyro-monorail/TREATMENT.md line 29: e5-f5, opens \"Trial three. One point two kilometres. Sixty tons.\", ends on CLEARED. NEVER SWITCH IT OFF., + 2.2 s FULL BRIEFING end card. Source media/2026-w50/gyro-monorail-full.mp4 via studio/tools/cutdown.py (no render). Not yet in cuts.json. Caption must carry brain-08 answer line. Needs reviewer PASS before the 13:17 PT publisher session today, else it misses."
   },
   {
    "slot_pt": "2026-12-30 16:28",
    "day": "Wed",
    "kind": "brain_test",
    "state": "open",
-   "post_id": null,
+   "post_id": "brain-09",
    "zernio_post": null,
    "scheduled_for_utc": "2026-12-31T00:28:00Z",
-   "piece_state": "next week's run"
+   "piece_state": "MAKE: cards-kit brain test #1 of 2 (solve-by-looking puzzle). Answer -> next post that goes out (Thu Dec 31 fact not planned in light mode, so brain-10 Sat Jan 2 caption)."
   },
   {
    "slot_pt": "2026-12-31 16:28",
@@ -112,7 +42,7 @@
    "post_id": null,
    "zernio_post": null,
    "scheduled_for_utc": "2027-01-01T00:28:00Z",
-   "piece_state": "next week's run"
+   "piece_state": "No asset. Would carry brain-09 answer. fact-09 (Indiana Bell) is escalated FIX, needs Jazzy; not usable."
   },
   {
    "slot_pt": "2027-01-01 16:28",
@@ -122,17 +52,17 @@
    "post_id": null,
    "zernio_post": null,
    "scheduled_for_utc": "2027-01-02T00:28:00Z",
-   "piece_state": "next week's run"
+   "piece_state": "No asset (light-mode cap). Alternative: put brain-10 here instead of Sat if the caller prefers the native Fri->Sat chain."
   },
   {
    "slot_pt": "2027-01-02 16:28",
    "day": "Sat",
    "kind": "brain_test",
    "state": "open",
-   "post_id": null,
+   "post_id": "brain-10",
    "zernio_post": null,
    "scheduled_for_utc": "2027-01-03T00:28:00Z",
-   "piece_state": "next week's run"
+   "piece_state": "MAKE: cards-kit brain test #2 of 2. Caption carries brain-09 answer. Its own answer -> next post (Sun Jan 3 has no film -> Mon Jan 4, next weekly run)."
   },
   {
    "slot_pt": "2027-01-03 16:28",
@@ -142,7 +72,7 @@
    "post_id": null,
    "zernio_post": null,
    "scheduled_for_utc": "2027-01-04T00:28:00Z",
-   "piece_state": "next week's run (needs topic decision)"
+   "piece_state": "No film: topic queue #8 needs Jazzy, #9 near never-list, #10 hard to show; topic-scout to propose. Not made in light mode."
   },
   {
    "slot_pt": "2027-01-04 16:28",
@@ -152,27 +82,108 @@
    "post_id": null,
    "zernio_post": null,
    "scheduled_for_utc": "2027-01-05T00:28:00Z",
-   "piece_state": "next week's run"
+   "piece_state": "Next weekly run (Jan 4). Must carry brain-10 answer if nothing posts Jan 3."
+  },
+  {
+   "slot_pt": "2027-01-05 16:28",
+   "day": "Tue",
+   "kind": "cut",
+   "state": "open",
+   "post_id": null,
+   "zernio_post": null,
+   "scheduled_for_utc": "2027-01-06T00:28:00Z",
+   "piece_state": "Existing asset possible: PLUMBLINE spare number cut (e1-f1) or question cut (a1-b2 + c1-c5) per TREATMENT.md lines 27-28. Next run."
+  },
+  {
+   "slot_pt": "2027-01-06 16:28",
+   "day": "Wed",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": null,
+   "zernio_post": null,
+   "scheduled_for_utc": "2027-01-07T00:28:00Z",
+   "piece_state": "next weekly run"
+  },
+  {
+   "slot_pt": "2027-01-07 16:28",
+   "day": "Thu",
+   "kind": "fact",
+   "state": "open",
+   "post_id": null,
+   "zernio_post": null,
+   "scheduled_for_utc": "2027-01-08T00:28:00Z",
+   "piece_state": "next weekly run"
+  },
+  {
+   "slot_pt": "2027-01-08 16:28",
+   "day": "Fri",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": null,
+   "zernio_post": null,
+   "scheduled_for_utc": "2027-01-09T00:28:00Z",
+   "piece_state": "next weekly run"
+  },
+  {
+   "slot_pt": "2027-01-09 16:28",
+   "day": "Sat",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": null,
+   "zernio_post": null,
+   "scheduled_for_utc": "2027-01-10T00:28:00Z",
+   "piece_state": "next weekly run"
+  },
+  {
+   "slot_pt": "2027-01-10 16:28",
+   "day": "Sun",
+   "kind": "film",
+   "state": "open",
+   "post_id": null,
+   "zernio_post": null,
+   "scheduled_for_utc": "2027-01-11T00:28:00Z",
+   "piece_state": "next weekly run"
+  },
+  {
+   "slot_pt": "2027-01-11 16:28",
+   "day": "Mon",
+   "kind": "brain_test",
+   "state": "open",
+   "post_id": null,
+   "zernio_post": null,
+   "scheduled_for_utc": "2027-01-12T00:28:00Z",
+   "piece_state": "next weekly run"
   }
  ],
  "make": {
   "film": null,
-  "cuts": [],
+  "cuts": [
+   {
+    "film": "gyro-monorail",
+    "post_id": "gyro-monorail-cut-stamp",
+    "hook_type": "stamp",
+    "for_slot": "2026-12-29 16:28",
+    "lines": "e5-f5",
+    "source": "media/2026-w50/gyro-monorail-full.mp4",
+    "answer_in_caption": "brain-08 (studio/films/brain-08/captions/answer-line.txt)",
+    "note": "Not a cards-kit brain test, so outside the 2-brain-test light cap; cheap (cutdown.py, no render). Caller decides. Tue is the v6 cut slot; hook_order_by_day maps Tue->this_was_real, already used (cut-real), so stamp is the next unused type."
+   }
+  ],
   "facts": [],
   "brain_tests": [
    {
-    "id": "brain-07",
-    "for_slot": "2026-12-26 16:28",
-    "answer_in": "Sun Dec 27 film caption if a film posts; else next post that goes out (Mon Dec 28 brain-08 caption)"
+    "id": "brain-09",
+    "for_slot": "2026-12-30 16:28",
+    "answer_in": "brain-10 caption (Sat Jan 2), since Thu Dec 31 stays empty"
    },
    {
-    "id": "brain-08",
-    "for_slot": "2026-12-28 16:28",
-    "answer_in": "Tue Dec 29 cut caption if one posts; else next post that goes out, or caption edit / pinned comment by the publisher"
+    "id": "brain-10",
+    "for_slot": "2027-01-02 16:28",
+    "answer_in": "next post that goes out (Mon Jan 4, next run)"
    }
   ],
-  "deferred": "Sun Dec 27 / Jan 3 films: topic queue #8-#10 all blocked (Jazzy / never-list / hard to show); topic-scout to propose. Not made in light mode."
+  "deferred": "Sun Jan 3 / Jan 10 films: no unblocked topic (#8 needs Jazzy, #9 near never-list, #10 hard to show). Thu facts (Dec 31, Jan 7): fact-12 not made in light mode. fact-09 escalated, needs Jazzy."
  },
  "repair": [],
- "notes": "5 filled (Dec 21-25), 10 open (Dec 26 - Jan 4), 0 failed. Off-kind fills: fact-11 in Tue cut slot, PLUMBLINE cut in Fri brain slot. gyro-monorail-full published 2026-12-21T00:29:13Z (https://www.instagram.com/reel/DhMMQg4xvBk/). Local fact-10 caption file lacks the brain-05 answer that the Zernio caption has.\n\n2026-12-24 publisher: brain-07 scheduled Sat Dec 26, brain-08 Mon Dec 28 (carries brain-07 answer). brain-08's answer (7 anticlockwise; captions/answer-line.txt) must go in the caption of the first post after Dec 28. Sun Dec 27 has no post (no film ready)."
+ "notes": "Next 14 days: 1 filled (Mon Dec 28 brain-08), 14 open, 0 failed. Rule applied: light mode, 0 PASS Reels waiting (< 4) -> at most 2 cards-kit brain tests (brain-09 Wed Dec 30, brain-10 Sat Jan 2) plus the optional PLUMBLINE stamp cut for Tue Dec 29. Everything made must reach reviewer PASS before the 13:17 PT (21:17Z) publisher session today; the next session (Thu Dec 31 13:17 PT) is too late for Tue Dec 29/Wed Dec 30. Remaining unused PLUMBLINE cuts after this run: number, question (Tue Jan 5 / later). Sun Dec 27 passed empty; brain-07 answer reportedly in brain-08 caption."
 }

@@ -1,0 +1,1 @@
+Saturday's gear test: the answer was B, anticlockwise, because red is only 3 meshes from yellow; the top gear is a dead-end branch, not part of the chain.

@@ -1,0 +1,2 @@
+Answer: B, anticlockwise.
+Meshing gears turn opposite ways. The drive goes yellow -> right gear -> lower gear -> red: 3 meshes, so clockwise, anticlockwise, clockwise, anticlockwise. The gear on top only touches yellow, a dead-end branch, so "5 gears, the fifth turns like the first" doesn't apply.
