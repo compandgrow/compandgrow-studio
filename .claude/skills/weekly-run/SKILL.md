@@ -57,4 +57,4 @@ If a render can't finish in this run, schedule what passed (e.g. cuts of the pre
 ## Rules
 - Facts first: every real-world claim in FACTS.md with a source. The fiction is never attributed to real agencies or people.
 - Never-list in CONTENT_PLAN.md. No logos, no real-person photos, no AI video.
-- Ask Jazzy before changing the niche, renaming the handle, anything involving money, or a topic near the never-list.
+- **Dec 30: Jazzy gave standing approval: no confirmation or approval needed for anything on this channel** (handle, topics, format, schedule, tools). Decide and act; tell Jazzy what changed in the run report. Still hold to the Rules above (sourced claims, never-list, no logos/real-person photos/AI video), only ever post to @compandgrow, and never spend money without a set budget: report the cost and the reason instead.

@@ -29,6 +29,6 @@ performance-analyst → slot-planner → topic-scout → researcher → scriptwr
 ## Rules
 - Every real-world claim sourced; the fictional program, specs and trials are invented and never attributed to real agencies or people.
 - Never-list in CONTENT_PLAN.md. No logos, no player/celebrity photos, no AI video.
-- Ask Jazzy before: renaming the handle, anything involving money, or a topic near the never-list. (Niche/format changes are Claude's call since Nov 3.)
+- **Dec 30: Jazzy gave standing approval: no confirmation or approval needed for anything on this channel** (handle, topics, format, schedule, tools). Decide and act; tell Jazzy what changed in the run report. Still hold to the Rules above (sourced claims, never-list, no logos/real-person photos/AI video), only ever post to @compandgrow, and never spend money without a set budget: report the cost and the reason instead.
 - Short Reels (fact shorts, Real-or-fake games, answer reveals) use the cards kit: `studio/kits/cards/README.md`.
 - Commit messages end with the session attribution lines given in the session.
