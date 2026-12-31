@@ -973,9 +973,11 @@
       "zernio_post": "6b357803c14ad0301217a210",
       "media_url": "https://media.zernio.com/media/1798666074735_1f794f22a37f86fb_gyro-monorail-cut-stamp.mp4",
       "cdn_ref": null,
-      "status": "scheduled",
+      "status": "published",
       "format_version": 6,
-      "note": "reviewer PASS 2026-12-28 (round 2 for the cut and brain-10 caption). Not uploaded: Zernio storage PUT 403 from the scheduled session; for the manual publisher (Mon Dec 28 13:17 PT). Uploaded + scheduled by the manual publisher Dec 30 (re-slotted: Dec 29 slot had passed; one post a day Dec 30, 31, Jan 1)."
+      "note": "reviewer PASS 2026-12-28 (round 2 for the cut and brain-10 caption). Not uploaded: Zernio storage PUT 403 from the scheduled session; for the manual publisher (Mon Dec 28 13:17 PT). Uploaded + scheduled by the manual publisher Dec 30 (re-slotted: Dec 29 slot had passed; one post a day Dec 30, 31, Jan 1).",
+      "published_at": "2026-12-31T00:29:28Z",
+      "platform_url": "https://www.instagram.com/reel/Dhl8N2lFcEs/"
     },
     {
       "id": "brain-09",
